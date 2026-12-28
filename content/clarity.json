@@ -1,0 +1,87 @@
+{
+ "questions": [
+  {
+   "area": "setup",
+   "question": "How is your business set up?",
+   "scores": {}
+  },
+  {
+   "area": "records",
+   "question": "How often are your books updated?",
+   "scores": {
+    "Every week": 2,
+    "Every month": 2,
+    "Only at tax time": 0,
+    "I am not sure they are up to date": 0
+   }
+  },
+  {
+   "area": "records",
+   "question": "How are your bank accounts reconciled?",
+   "scores": {
+    "Every month": 2,
+    "When I remember": 1,
+    "We are 3 months or more behind": 0,
+    "Never": 0
+   }
+  },
+  {
+   "area": "clarity",
+   "question": "Do you know your cash position today?",
+   "scores": {
+    "Yes, exactly": 2,
+    "Roughly": 1,
+    "No idea": 0
+   }
+  },
+  {
+   "area": "compliance",
+   "question": "How are your BAS and GST lodged?",
+   "scores": {
+    "On time by a bookkeeper or agent": 2,
+    "On time by me": 2,
+    "Sometimes late": 1,
+    "I am behind": 0
+   }
+  },
+  {
+   "area": "compliance",
+   "question": "How are payroll and super handled?",
+   "scores": {
+    "Automated and on time": 2,
+    "Manual but on time": 2,
+    "Sometimes late": 0
+   }
+  },
+  {
+   "area": "clarity",
+   "question": "Do you get monthly reports, like a profit and loss?",
+   "scores": {
+    "Yes, and I understand them": 2,
+    "Yes, but I do not read them": 1,
+    "No": 0
+   }
+  },
+  {
+   "area": "records",
+   "question": "How do you keep receipts and invoices?",
+   "scores": {
+    "Digital and matched automatically": 2,
+    "A mix of paper and digital": 1,
+    "In a shoebox or a pile": 0
+   }
+  },
+  {
+   "area": "worry",
+   "question": "What is your biggest bookkeeping worry right now?",
+   "scores": {}
+  }
+ ],
+ "trays": {
+  "setup": "Business",
+  "records": "Records",
+  "compliance": "BAS and payroll",
+  "clarity": "Cash and reports",
+  "worry": "Your worry"
+ }
+}

@@ -1,0 +1,6 @@
+{
+  "name": "botg-gsap-theme",
+  "private": true,
+  "scripts": { "build:css": "tailwindcss -i ./assets/css/home-src.css -o ./assets/css/home.css --minify" },
+  "devDependencies": { "tailwindcss": "^3.4.13" }
+}

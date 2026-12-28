@@ -1,0 +1,49 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+  body { font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; color: #3A3B3D; overflow-x: hidden; }
+
+  /* Placeholder image: grey picture icon on a pale panel. Aspect ratio is set by the class, so it scales to any width. */
+  .ph { position: relative; overflow: hidden; background: #F3F4F6; border-radius: 1.25rem; width: 100%; }
+  .ph .inner { position: absolute; inset: -12% 0; display: flex; align-items: center; justify-content: center; will-change: transform; }
+  .ph svg.pic { width: 34%; max-width: 160px; min-width: 44px; color: #9298A1; }
+  .ph .tag { position: absolute; left: .75rem; bottom: .6rem; font-size: .7rem; font-weight: 600; color: #6b7280; background: #ffffffcc; padding: .15rem .5rem; border-radius: 999px; }
+  .ar-16x9 { aspect-ratio: 16 / 9; } .ar-4x3 { aspect-ratio: 4 / 3; } .ar-3x2 { aspect-ratio: 3 / 2; } .ar-1x1 { aspect-ratio: 1 / 1; } .ar-4x5 { aspect-ratio: 4 / 5; } .ar-21x9 { aspect-ratio: 21 / 9; }
+
+  .word { display: inline-block; overflow: hidden; vertical-align: top; padding-bottom: .08em; } .word > span { display: inline-block; will-change: transform; }
+  .marquee { display: flex; gap: 3rem; width: max-content; }
+  .nav-link { position: relative; } .nav-link::after { content: ""; position: absolute; left: 0; bottom: -4px; height: 2px; width: 100%; background: #A80C7A; transform: scaleX(0); transform-origin: left; transition: transform .3s; }
+  .nav-link:hover::after { transform: scaleX(1); }
+  .btn { display: inline-block; transition: transform .2s, box-shadow .2s; } .btn:hover { box-shadow: 0 10px 24px -8px rgba(168,12,122,.55); }
+  .float { will-change: transform; }
+  .coin { display:grid; place-content:center; width:3.5rem; height:3.5rem; border-radius:50%; background:#F5B301; border:4px double #c98f00; color:#4B196F; font-size:1.4rem; font-weight:800; box-shadow:0 10px 20px -8px rgba(44,15,66,.6); }
+  #progress { transform-origin: left; transform: scaleX(0); }
+  @media (prefers-reduced-motion: reduce) { * { animation: none !important; transition: none !important; } }
+  .fam-stage { position:relative; height:100vh; min-height:34rem; overflow:hidden; }
+  .fam-frame { position:absolute; inset:0; margin:0; overflow:hidden; }
+  .fam-frame img { width:100%; height:100%; object-fit:cover; object-position:62% 40%; }
+  .fam-text { position:absolute; inset:0; display:flex; flex-direction:column; justify-content:flex-end; align-items:flex-start; padding:0 clamp(1.25rem,7vw,7rem) 12vh; color:#fff; background:linear-gradient(to top, rgba(26,8,40,.85), rgba(26,8,40,.35) 45%, transparent 70%); }
+  .fam-text h2 { font-size:clamp(2.2rem,5.5vw,4.5rem); font-weight:800; line-height:1.05; max-width:14ch; }
+  .fam-text p { font-size:clamp(1.05rem,1.6vw,1.35rem); max-width:34rem; margin:1rem 0 1.75rem; }
+  /* Services deck: one service per screen, sliding left, then all five together */
+  .deck { height:100vh; min-height:38rem; position:relative; overflow:hidden; padding:0 !important; }
+  .deck-track { display:flex; width:500%; height:100%; }
+  .deck-slide { width:20%; height:100%; display:grid; grid-template-columns:5fr 7fr; gap:3rem; align-items:center; padding:6rem clamp(1.5rem,7vw,7rem) 4rem; }
+  .deck-slide:nth-child(odd) { background:#fff; }
+  .deck-slide:nth-child(3) { background:#4B196F; color:#fff; }
+  .deck-slide small { display:block; font-weight:800; letter-spacing:.14em; text-transform:uppercase; color:#A80C7A; margin-bottom:1rem; }
+  .deck-slide h3 { font-size:clamp(2rem,3.8vw,3.4rem); font-weight:800; line-height:1.1; color:#4B196F; }
+  .deck-slide p { font-size:1.25rem; margin:1rem 0 2rem; }
+  .deck-slide:nth-child(3) h3 { color:#fff; }
+  .deck-slide:nth-child(3) small { color:#F5B301; }
+  .deck-slide img { width:100%; height:min(62vh,34rem); object-fit:cover; border-radius:1.5rem; box-shadow:0 30px 50px -30px rgba(44,15,66,.6); }
+  .deck-all { position:absolute; inset:0; display:flex; flex-direction:column; justify-content:center; padding-top:4rem; visibility:hidden; }
+  .deck-all #cards { grid-template-columns:repeat(5,minmax(0,1fr)); gap:1rem; }
+  .deck-dots { position:absolute; left:0; right:0; bottom:1.5rem; display:flex; justify-content:center; gap:.6rem; }
+  .deck-dots i { width:2.2rem; height:.3rem; border-radius:9px; background:#c9b3d8; transition:background .3s; }
+  .deck-dots i.on { background:#A80C7A; }
+
+.s-logo img, .s-footlogo { max-width:none; }
+.sub h2, .sub h3 { font-weight:700; }
+.sub p { margin:0 0 1rem; }

@@ -1,0 +1,248 @@
+[
+    {
+        "slug": "contact-form",
+        "title": "Contact Form",
+        "fields": [
+            {
+                "field_id": "name",
+                "type": "text",
+                "label": "Name",
+                "placeholder": "Your name",
+                "required": true,
+                "width": "half"
+            },
+            {
+                "field_id": "email",
+                "type": "email",
+                "label": "Email",
+                "placeholder": "you@business.com.au",
+                "required": true,
+                "width": "half"
+            },
+            {
+                "field_id": "phone",
+                "type": "tel",
+                "label": "Phone",
+                "placeholder": "Optional",
+                "required": false,
+                "width": "half"
+            },
+            {
+                "field_id": "topic",
+                "type": "select",
+                "label": "What do you need help with?",
+                "required": false,
+                "width": "half",
+                "options": [
+                    "Bookkeeping & Reconciliations",
+                    "BAS / IAS Lodgments",
+                    "Payroll & STP",
+                    "Cloud Bookkeeping Setup",
+                    "Nonprofit / Public Trustee Reporting",
+                    "Something else"
+                ]
+            },
+            {
+                "field_id": "message",
+                "type": "textarea",
+                "label": "Message",
+                "placeholder": "How can we help?",
+                "required": true,
+                "width": "full"
+            }
+        ],
+        "settings": {
+            "submit_label": "Send Message",
+            "success_message": "Thanks, your message is on its way. We will reply within one business day."
+        }
+    },
+    {
+        "slug": "newsletter-signup",
+        "title": "Newsletter Signup",
+        "fields": [
+            {
+                "field_id": "email",
+                "type": "email",
+                "label": "Email",
+                "placeholder": "Your email address",
+                "required": true
+            },
+            {
+                "field_id": "consent",
+                "type": "checkbox",
+                "label": "I agree to receive your newsletters and accept the data privacy statement.",
+                "required": true
+            }
+        ],
+        "settings": {
+            "submit_label": "Subscribe",
+            "success_message": "Thanks for subscribing, you are on the list."
+        }
+    },
+    {
+        "slug": "business-clarity-check",
+        "title": "Business Clarity Check",
+        "fields": [
+            {
+                "field_id": "field_CO50YGWb",
+                "type": "select",
+                "label": "1. How is your business set up?",
+                "placeholder": "Choose one",
+                "required": true,
+                "width": "full",
+                "options": [
+                    "Sole trader",
+                    "Partnership",
+                    "Company",
+                    "Trust",
+                    "Not-for-profit",
+                    "Not sure"
+                ]
+            },
+            {
+                "field_id": "field_pCzc6EJh",
+                "type": "select",
+                "label": "2. How often are your books updated?",
+                "placeholder": "Choose one",
+                "required": true,
+                "width": "full",
+                "options": [
+                    "Every week",
+                    "Every month",
+                    "Only at tax time",
+                    "I am not sure they are up to date"
+                ]
+            },
+            {
+                "field_id": "field_911hxy7z",
+                "type": "select",
+                "label": "3. How are your bank accounts reconciled?",
+                "placeholder": "Choose one",
+                "required": true,
+                "width": "full",
+                "options": [
+                    "Every month",
+                    "When I remember",
+                    "We are 3 months or more behind",
+                    "Never"
+                ]
+            },
+            {
+                "field_id": "field_gDVSOXvT",
+                "type": "select",
+                "label": "4. Do you know your cash position today?",
+                "placeholder": "Choose one",
+                "required": true,
+                "width": "full",
+                "options": [
+                    "Yes, exactly",
+                    "Roughly",
+                    "No idea"
+                ]
+            },
+            {
+                "field_id": "field_UetBaL4l",
+                "type": "select",
+                "label": "5. How are your BAS and GST lodged?",
+                "placeholder": "Choose one",
+                "required": true,
+                "width": "full",
+                "options": [
+                    "On time by a bookkeeper or agent",
+                    "On time by me",
+                    "Sometimes late",
+                    "I am behind"
+                ]
+            },
+            {
+                "field_id": "field_uO1oeEK7",
+                "type": "select",
+                "label": "6. How are payroll and super handled?",
+                "placeholder": "Choose one",
+                "required": true,
+                "width": "full",
+                "options": [
+                    "Automated and on time",
+                    "Manual but on time",
+                    "Sometimes late",
+                    "Not applicable"
+                ]
+            },
+            {
+                "field_id": "field_ri7dywvu",
+                "type": "select",
+                "label": "7. Do you get monthly reports, like a profit and loss?",
+                "placeholder": "Choose one",
+                "required": true,
+                "width": "full",
+                "options": [
+                    "Yes, and I understand them",
+                    "Yes, but I do not read them",
+                    "No"
+                ]
+            },
+            {
+                "field_id": "field_Lyxf8h2H",
+                "type": "select",
+                "label": "8. How do you keep receipts and invoices?",
+                "placeholder": "Choose one",
+                "required": true,
+                "width": "full",
+                "options": [
+                    "Digital and matched automatically",
+                    "A mix of paper and digital",
+                    "In a shoebox or a pile"
+                ]
+            },
+            {
+                "field_id": "field_YhKA61ht",
+                "type": "textarea",
+                "label": "9. What is your biggest bookkeeping worry right now?",
+                "placeholder": "Optional",
+                "required": false,
+                "width": "full"
+            },
+            {
+                "field_id": "field_Sf71id82",
+                "type": "text",
+                "label": "Your name",
+                "placeholder": "",
+                "required": true,
+                "width": "half"
+            },
+            {
+                "field_id": "field_mQoL8EIr",
+                "type": "email",
+                "label": "Your email",
+                "placeholder": "",
+                "required": true,
+                "width": "half"
+            },
+            {
+                "field_id": "field_CAPihM3l",
+                "type": "tel",
+                "label": "Phone (optional)",
+                "placeholder": "",
+                "required": false,
+                "width": "half"
+            },
+            {
+                "field_id": "field_e6oF54YE",
+                "type": "text",
+                "label": "Business name (optional)",
+                "placeholder": "",
+                "required": false,
+                "width": "half"
+            }
+        ],
+        "settings": {
+            "notify_enabled": true,
+            "notify_email": "",
+            "success_message": "Thanks, we have your answers. We will email your Clarity Check result shortly.",
+            "submit_label": "Get my Clarity Check result",
+            "anim_entrance": "none",
+            "anim_invalid": false,
+            "anim_success": false
+        }
+    }
+]

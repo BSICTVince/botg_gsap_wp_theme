@@ -1,0 +1,224 @@
+{
+ "primary": [
+  [
+   "Home",
+   "/",
+   []
+  ],
+  [
+   "About Us",
+   "/about/",
+   [
+    [
+     "About Us",
+     "/about/"
+    ],
+    [
+     "Meet Our Team",
+     "/team/"
+    ],
+    [
+     "Testimonials",
+     "/testimonials/"
+    ]
+   ]
+  ],
+  [
+   "Services",
+   "/services/",
+   [
+    [
+     "BAS and IAS",
+     "/services/bas-ias-lodgments/"
+    ],
+    [
+     "Bookkeeping",
+     "/services/bookkeeping-reconciliations/"
+    ],
+    [
+     "Cloud Bookkeeping Setup and Support",
+     "/services/payroll-cloud-setup/"
+    ],
+    [
+     "Public Trustee Reporting",
+     "/public-trustee-reporting/"
+    ]
+   ]
+  ],
+  [
+   "Partners",
+   "/partners/",
+   [
+    [
+     "Xero",
+     "/partners/xero/"
+    ],
+    [
+     "MYOB",
+     "/partners/myob/"
+    ],
+    [
+     "Cin7",
+     "/partners/cin7/"
+    ],
+    [
+     "Cloud Accounting",
+     "/partners/cloud-accounting/"
+    ],
+    [
+     "Deputy",
+     "/partners/deputy/"
+    ],
+    [
+     "Dext",
+     "/partners/dext/"
+    ],
+    [
+     "Hubdoc",
+     "/partners/hubdoc/"
+    ],
+    [
+     "MechanicDesk",
+     "/partners/mechanicdesk/"
+    ],
+    [
+     "QuickBooks Online",
+     "/partners/quickbooks-online/"
+    ]
+   ]
+  ],
+  [
+   "Resources",
+   "/resources/",
+   [
+    [
+     "Free Business Clarity Check",
+     "/clarity-check/"
+    ],
+    [
+     "Calculators",
+     "/calculators/"
+    ],
+    [
+     "Blog",
+     "/blog/"
+    ],
+    [
+     "Business Guides",
+     "/guides/"
+    ],
+    [
+     "Key Dates",
+     "/key-dates/"
+    ],
+    [
+     "Templates & Checklists",
+     "/resources/"
+    ]
+   ]
+  ],
+  [
+   "Compliance",
+   "/ato-compliance/",
+   [
+    [
+     "ATO Compliance",
+     "/ato-compliance/"
+    ],
+    [
+     "Dates to Remember",
+     "/dates-to-remember/"
+    ],
+    [
+     "Policy Statement (PDF)",
+     "/wp-content/uploads/2026/10/policy-statement.pdf"
+    ],
+    [
+     "Tax Agent Services Act 2009 (PDF)",
+     "/wp-content/uploads/2026/10/tasa-2009-disclosure.pdf"
+    ]
+   ]
+  ],
+  [
+   "Contact",
+   "/contact/",
+   []
+  ]
+ ],
+ "client-area": [
+  [
+   "How to nominate us as your authorised agent",
+   "/resources/how-to-nominate-us-as-your-authorised-agent/",
+   []
+  ],
+  [
+   "Xero Login",
+   "https://login.xero.com",
+   []
+  ],
+  [
+   "MYOB Login",
+   "https://www.myob.com/au",
+   []
+  ],
+  [
+   "QuickBooks Online Login",
+   "https://app.qbo.intuit.com/app/login",
+   []
+  ],
+  [
+   "Dext Login",
+   "https://app.dext.com/login/",
+   []
+  ],
+  [
+   "Hubdoc Login",
+   "https://app.hubdoc.com/login",
+   []
+  ],
+  [
+   "MechanicDesk Login",
+   "https://www.mechanicdesk.com.au/auto_workshop/login",
+   []
+  ]
+ ],
+ "footer": [
+  [
+   "Home",
+   "/",
+   []
+  ],
+  [
+   "About Us",
+   "/about/",
+   []
+  ],
+  [
+   "Blog",
+   "/blog/",
+   []
+  ],
+  [
+   "Contact",
+   "/contact/",
+   []
+  ]
+ ],
+ "specialist": [
+  [
+   "Payroll Specialists in Perth",
+   "/payroll-specialists-perth/",
+   []
+  ],
+  [
+   "Public Trustee Reporting",
+   "/public-trustee-reporting/",
+   []
+  ],
+  [
+   "Not for Profit Bookkeeping",
+   "/nonprofit-compliance-accounting/",
+   []
+  ]
+ ]
+}

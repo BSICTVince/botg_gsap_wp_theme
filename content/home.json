@@ -1,0 +1,193 @@
+[
+ {
+  "acf_fc_layout": "hero",
+  "eyebrow": "Perth bookkeepers and registered BAS agents",
+  "title": "Books done properly. Then the advice to take your business further.",
+  "text": "We keep your numbers right, then use them to show you your next step.",
+  "button": "Book a free consultation",
+  "link": {
+   "title": "See what we do",
+   "url": "#services",
+   "target": ""
+  },
+  "image": "live/hero-laptop.jpg"
+ },
+ {
+  "acf_fc_layout": "ticker",
+  "items": [
+   {
+    "text": "Bookkeeping"
+   },
+   {
+    "text": "BAS and IAS"
+   },
+   {
+    "text": "Payroll and super"
+   },
+   {
+    "text": "Cloud accounting"
+   },
+   {
+    "text": "Advice that moves you forward"
+   }
+  ]
+ },
+ {
+  "acf_fc_layout": "team",
+  "title": "Not just the books. We read what they are telling you.",
+  "text": "<p>Most bookkeepers stop at the numbers. Each month we look at your profit, cash and costs and tell you in plain English what to do next.</p><p>That is how a small business moves up to the next level.</p>",
+  "people": [
+   {
+    "image": "live/natalie.jpg",
+    "name": "Natalie"
+   },
+   {
+    "image": "live/chau.jpg",
+    "name": "Chau"
+   },
+   {
+    "image": "live/ellie.jpg",
+    "name": "Ellie"
+   }
+  ]
+ },
+ {
+  "acf_fc_layout": "services",
+  "title": "What we do",
+  "text": "Five services, done by registered professionals, explained in plain English.",
+  "items": [
+   {
+    "title": "Bookkeeping and reconciliations",
+    "text": "Your accounts kept up to date, every month.",
+    "image": "photos/352.jpg",
+    "link": {
+     "title": "Read more",
+     "url": "/services/bookkeeping-reconciliations/",
+     "target": ""
+    }
+   },
+   {
+    "title": "BAS and IAS lodgements",
+    "text": "Lodged on time by registered BAS agents.",
+    "image": "photos/355.jpg",
+    "link": {
+     "title": "Read more",
+     "url": "/services/bas-ias-lodgments/",
+     "target": ""
+    }
+   },
+   {
+    "title": "Payroll and super",
+    "text": "Your team paid right and on time.",
+    "image": "photos/365.jpg",
+    "link": {
+     "title": "Read more",
+     "url": "/services/payroll-cloud-setup/",
+     "target": ""
+    }
+   },
+   {
+    "title": "Cloud accounting setup",
+    "text": "Xero, MYOB and QuickBooks Online set up properly.",
+    "image": "photos/358.jpg",
+    "link": {
+     "title": "Read more",
+     "url": "/services/payroll-cloud-setup/",
+     "target": ""
+    }
+   },
+   {
+    "title": "Public Trustee reporting",
+    "text": "Accurate, on time reporting.",
+    "image": "photos/363.jpg",
+    "link": {
+     "title": "Read more",
+     "url": "/public-trustee-reporting/",
+     "target": ""
+    }
+   }
+  ]
+ },
+ {
+  "acf_fc_layout": "advice",
+  "title": "From records to next steps.",
+  "text": "Every month your books become a short plan: where you stand, what to watch, what to do next.",
+  "items": [
+   {
+    "title": "Know where you stand",
+    "text": "Clear, current numbers."
+   },
+   {
+    "title": "Spot problems early",
+    "text": "Before they cost you."
+   },
+   {
+    "title": "Decide your next move with confidence",
+    "text": "Backed by your own figures."
+   }
+  ]
+ },
+ {
+  "acf_fc_layout": "photo",
+  "image": "live/stay-compliant.jpg",
+  "title": "More time for your family.",
+  "text": "Leave the books to us, so your evenings and weekends go to the people you love, not to receipts and reconciliations.",
+  "button": "Book a free consultation"
+ },
+ {
+  "acf_fc_layout": "image_text",
+  "title": "Why use a registered BAS agent?",
+  "text": "<p>Only registered BAS agents can legally lodge your BAS for a fee. We are registered with the Tax Practitioners Board, so your lodgements and advice are covered.</p>",
+  "link": {
+   "title": "See our BAS service",
+   "url": "/services/bas-ias-lodgments/",
+   "target": ""
+  },
+  "image": "live/laptop-hands.jpg"
+ },
+ {
+  "acf_fc_layout": "logos",
+  "title": "Trusted partners and certified specialists",
+  "items": [
+   {
+    "name": "Xero",
+    "image": "partners/xero-gold-partner.png"
+   },
+   {
+    "name": "MYOB",
+    "image": "partners/myob-diamond-partner.png"
+   },
+   {
+    "name": "QuickBooks",
+    "image": "partners/quickbooks-proadvisor.png"
+   },
+   {
+    "name": "Dext",
+    "image": "partners/dext-partner.png"
+   },
+   {
+    "name": "Hubdoc",
+    "image": "partners/hubdoc-partner.png"
+   },
+   {
+    "name": "Tax Practitioners Board, registered BAS agent",
+    "image": "partners/tpb-bas-agent.png"
+   },
+   {
+    "name": "Member of the Institute of Certified Bookkeepers",
+    "image": "partners/icb-member.jpg"
+   }
+  ]
+ },
+ {
+  "acf_fc_layout": "stories",
+  "title": "Client stories",
+  "items": []
+ },
+ {
+  "acf_fc_layout": "cta",
+  "title": "Let's talk about your next step.",
+  "text": "Free consultation. Response within one business day.",
+  "button": "Book a free consultation"
+ }
+]

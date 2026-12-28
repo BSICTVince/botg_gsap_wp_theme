@@ -1,0 +1,1 @@
+<div class="facts"><?php foreach ( (array) ( $args['items'] ?? array() ) as $item ) : ?><div><b><?php echo esc_html( $item['title'] ); ?></b><p><?php echo esc_html( $item['text'] ); ?></p></div><?php endforeach; ?></div>

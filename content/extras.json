@@ -1,0 +1,103 @@
+{
+ "partner_flow": {
+  "xero": [
+   "Live bank feeds and your apps",
+   "Set up, tidy and reconcile your file",
+   "Reports you can act on"
+  ],
+  "myob": [
+   "Your MYOB Business, AccountRight or old desktop file",
+   "Move, set up and reconcile it",
+   "A platform that earns its keep"
+  ],
+  "cin7": [
+   "Stock, orders and sales channels",
+   "Connect Cin7 to your accounting file",
+   "Stock and cost of goods in your books"
+  ],
+  "cloud-accounting": [
+   "Bank feeds, receipts and apps",
+   "Design and connect the right tools",
+   "Live numbers on any device"
+  ],
+  "deputy": [
+   "Rosters and timesheets",
+   "Link approved hours to payroll",
+   "Pay runs without re-keying"
+  ],
+  "dext": [
+   "A photo or an emailed invoice",
+   "Check the coding and matching",
+   "No more shoebox of receipts"
+  ],
+  "hubdoc": [
+   "Bills and statements from suppliers and banks",
+   "Sync them to your accounting file",
+   "Source documents attached for audit"
+  ],
+  "mechanicdesk": [
+   "Jobs, parts and labour",
+   "Connect the workshop to your books",
+   "Revenue recorded without double entry"
+  ],
+  "quickbooks-online": [
+   "Your current books",
+   "Set up, migrate and train your team",
+   "A clean file at tax time"
+  ]
+ },
+ "partner_login": {
+  "xero": "https://login.xero.com",
+  "myob": "https://www.myob.com/au",
+  "quickbooks-online": "https://app.qbo.intuit.com/app/login",
+  "dext": "https://app.dext.com/login/",
+  "hubdoc": "https://app.hubdoc.com/login",
+  "mechanicdesk": "https://www.mechanicdesk.com.au/auto_workshop/login"
+ },
+ "services": {
+  "bookkeeping-reconciliations": {
+   "when": "Every week or month",
+   "image": "photos/352.jpg",
+   "tab": "Bookkeeping",
+   "lines": [
+    "Coding your transactions",
+    "Reconciling every account",
+    "Plain English financial statements",
+    "Rescue bookkeeping if you are behind"
+   ]
+  },
+  "payroll-cloud-setup": {
+   "when": "Set up, then each pay run",
+   "image": "photos/358.jpg",
+   "tab": "Payroll and cloud",
+   "lines": [
+    "Workflow check and the right platform",
+    "Clean data migration",
+    "Paperwork automated",
+    "Team training and ongoing help"
+   ]
+  },
+  "bas-ias-lodgments": {
+   "when": "Monthly or quarterly",
+   "image": "photos/355.jpg",
+   "tab": "BAS and IAS",
+   "lines": [
+    "BAS and IAS prepared for you",
+    "Lodged electronically",
+    "Registered with the Tax Practitioners Board",
+    "Lodgment extensions as your agent"
+   ]
+  },
+  "public-trustees-reporting": {
+   "when": "Every year",
+   "image": "photos/363.jpg",
+   "tab": "Public Trustee",
+   "lines": [
+    "Annual statements of accounts",
+    "Administration bookkeeping",
+    "Help for administrators",
+    "Onsite in Perth or remote across Australia"
+   ]
+  }
+ }
+}

@@ -1,0 +1,1 @@
+<?php foreach ( (array) ( $args['items'] ?? array() ) as $item ) : ?><details class="faq"><summary><?php echo esc_html( $item['question'] ); ?></summary><p><?php echo nl2br( esc_html( $item['answer'] ) ); ?></p></details><?php endforeach; ?>

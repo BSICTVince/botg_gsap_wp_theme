@@ -1,0 +1,1 @@
+<?php if ( ! empty( $args['image'] ) ) : ?><figure class="pic"><?php echo botg_img( $args['image'], '', $args['alt'] ?? null ); // phpcs:ignore ?><?php if ( ! empty( $args['caption'] ) ) : ?><figcaption><?php echo esc_html( $args['caption'] ); ?></figcaption><?php endif; ?></figure><?php endif; ?>

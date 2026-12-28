@@ -1,0 +1,1 @@
+<blockquote class="tip"><p><?php echo esc_html( $args['text'] ?? '' ); ?></p><?php if ( ! empty( $args['name'] ) ) : ?><footer><?php echo esc_html( $args['name'] ); ?></footer><?php endif; ?></blockquote>
