@@ -18,7 +18,9 @@ $botg_title = botg_field( 'hero_title' );
 botg_hero(
 	$botg_title ? $botg_title : ( $botg_start['title'] ?? get_the_title() ),
 	$botg_lead ? $botg_lead : ( $botg_start['lead'] ?? '' ),
-	$botg_trail ? $botg_trail : ( $botg_start['parent'] ?? array() )
+	$botg_trail ? $botg_trail : ( $botg_start['parent'] ?? array() ),
+	'',
+	get_the_title()
 );
 if ( $botg_rows ) {
 	botg_render_sections( $botg_rows );
@@ -26,7 +28,7 @@ if ( $botg_rows ) {
 	echo '<section class="s-sec"><div class="wrap narrow prose reveal">' . $botg_body . '</div></section>'; // phpcs:ignore WordPress.Security.EscapeOutput -- filtered post content.
 }
 $botg_show = botg_field( 'show_cta' );
-if ( null === $botg_show || $botg_show ) {
+if ( null === $botg_show || '' === $botg_show ? ( $botg_start['cta'] ?? true ) : $botg_show ) {
 	botg_next_step();
 }
 get_footer();

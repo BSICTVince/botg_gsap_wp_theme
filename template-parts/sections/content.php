@@ -13,7 +13,7 @@ $title = trim( (string) ( $args['title'] ?? '' ) );
 			<div class="reveal"><?php botg_render_blocks( $args['blocks_right'] ?? array() ); ?></div>
 		</div>
 	<?php else : ?>
-		<div class="wrap<?php echo $wide ? '' : ' narrow reveal'; ?>">
+		<div class="wrap<?php echo $wide ? '' : ' narrow reveal' . ( $title ? '' : ' prose' ); ?>">
 			<?php echo $title ? '<h2' . ( $wide ? ' class="center"' : '' ) . '>' . esc_html( $title ) . '</h2>' : ''; ?>
 			<?php botg_render_blocks( $args['blocks'] ?? array() ); ?>
 		</div>

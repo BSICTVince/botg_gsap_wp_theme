@@ -26,7 +26,7 @@ foreach ( array( 'goes_in' => 'Goes in', 'we_do' => 'We do', 'you_get' => 'You g
 	<?php echo $botg_body ? '<div class="prose">' . $botg_body . '</div>' : ''; // phpcs:ignore ?>
 </div></section>
 <section class="s-sec tint"><div class="wrap"><h2 class="center">Other tools we work with</h2><div class="pt-others">
-	<?php foreach ( get_posts( array( 'post_type' => 'integration', 'numberposts' => 20, 'post__not_in' => array( $botg_id ), 'orderby' => 'title', 'order' => 'ASC' ) ) as $botg_item ) : ?><a href="<?php echo esc_url( get_permalink( $botg_item ) ); ?>"><?php echo esc_html( get_the_title( $botg_item ) ); ?></a><?php endforeach; ?>
+	<?php foreach ( botg_partner_order( get_posts( array( 'post_type' => 'integration', 'numberposts' => 50, 'post__not_in' => array( $botg_id ) ) ) ) as $botg_item ) : ?><a href="<?php echo esc_url( get_permalink( $botg_item ) ); ?>"><?php echo esc_html( get_the_title( $botg_item ) ); ?></a><?php endforeach; ?>
 </div></div></section>
 <?php
 botg_next_step();

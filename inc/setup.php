@@ -66,11 +66,15 @@ add_filter( 'body_class', function ( $classes ) {
 add_action( 'pre_get_posts', function ( $query ) {
 	if ( ! is_admin() && $query->is_main_query() && $query->is_post_type_archive( array( 'guide', 'integration', 'service', 'testimonial' ) ) ) {
 		$query->set( 'posts_per_page', 100 );
-		if ( $query->is_post_type_archive( 'integration' ) && ! $query->get( 'orderby' ) ) {
-			$query->set( 'orderby', array( 'menu_order' => 'ASC', 'ID' => 'ASC' ) ); // Xero first, not newest first.
+		if ( $query->is_post_type_archive( 'guide' ) && ! $query->get( 'orderby' ) ) {
+			$query->set( 'orderby', 'title' );
+			$query->set( 'order', 'ASC' );
 		}
 	}
 } );
+add_filter( 'the_posts', function ( $posts, $query ) {
+	return ! is_admin() && $query->is_main_query() && $query->is_post_type_archive( 'integration' ) ? botg_partner_order( $posts ) : $posts;
+}, 10, 2 );
 
 /* ---- This site's details. Starting values only: anything saved in Weavit > Site Options wins. ---- */
 

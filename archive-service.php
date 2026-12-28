@@ -23,7 +23,7 @@ $botg_jump  = '';
 foreach ( $botg_files as $file ) {
 	$botg_jump .= '<a href="#' . esc_attr( $file['post']->post_name ) . '"><small>' . esc_html( $file['when'] ) . '</small>' . esc_html( $file['tab'] ) . '</a>';
 }
-botg_hero( $botg_title, $botg_lead, array(), '<nav class="sv-jump" aria-label="Jump to a service">' . $botg_jump . '</nav>' );
+botg_hero( $botg_title, $botg_lead, array(), '<nav class="sv-jump" aria-label="Jump to a service">' . $botg_jump . '</nav>', 'Services' );
 ?>
 <section class="sv"><div class="wrap">
 	<?php foreach ( $botg_files as $i => $file ) : $id = $file['post']->ID; ?>

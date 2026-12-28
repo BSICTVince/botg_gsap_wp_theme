@@ -47,33 +47,7 @@
     "blocks": [
      {
       "acf_fc_layout": "text",
-      "text": "<p>We provide peace of mind and high quality bookkeeping services to every client. We empower you to make the best possible decisions for your business by providing you the tools and information you need.</p>\n<h3>Company values</h3>"
-     },
-     {
-      "acf_fc_layout": "checklist",
-      "items": [
-       {
-        "text": "Personal Integrity"
-       },
-       {
-        "text": "Professional Ethics"
-       },
-       {
-        "text": "Accuracy"
-       },
-       {
-        "text": "Accountability"
-       },
-       {
-        "text": "Commitment"
-       },
-       {
-        "text": "Excellent Customer Service"
-       },
-       {
-        "text": "Positive Attitude"
-       }
-      ]
+      "text": "<p>We provide peace of mind and high quality bookkeeping services to every client. We empower you to make the best possible decisions for your business by providing you the tools and information you need.</p>\n<p>Company Values</p>\n<h3>Personal Integrity</h3>\n<h3>Professional Ethics</h3>\n<h3>Accuracy</h3>\n<h3>Accountability</h3>\n<h3>Commitment</h3>\n<h3>Excellent Customer Service</h3>\n<h3>Positive Attitude</h3>"
      }
     ],
     "blocks_right": [
@@ -112,7 +86,7 @@
     "blocks_right": [
      {
       "acf_fc_layout": "image",
-      "image": "live/natalie.jpg"
+      "image": "photos/364.jpg"
      }
     ]
    },
@@ -380,47 +354,8 @@
     "background": "white",
     "blocks": [
      {
-      "acf_fc_layout": "facts",
-      "items": [
-       {
-        "title": "Every month: 21st, Monthly BAS",
-        "text": "Monthly activity statements lodge and pay by the 21st of the following month."
-       },
-       {
-        "title": "Every quarter: 28th, BAS",
-        "text": "Quarterly BAS for self-lodgers: 28 Oct, 28 Feb, 28 Apr, 28 Jul."
-       },
-       {
-        "title": "Every year: 14 July, STP finalisation",
-        "text": "Finalise Single Touch Payroll data so employee income statements become \"tax ready\"."
-       },
-       {
-        "title": "Every year: 28 August, TPAR",
-        "text": "Taxable Payments Annual Report for construction, cleaning, courier, IT and security businesses."
-       },
-       {
-        "title": "Every year: 31 October, tax returns",
-        "text": "Self-lodger deadline, or engage a registered agent by this date to extend to 15 May."
-       }
-      ]
-     },
-     {
       "acf_fc_layout": "text",
-      "text": "<h3>Agent lodgment extensions</h3>\n<p>Registered agent electronic lodgment extends quarterly BAS due dates. Extension dates can change each year, check the current ATO BAS agent lodgment program.</p>"
-     },
-     {
-      "acf_fc_layout": "buttons",
-      "items": [
-       {
-        "link": {
-         "title": "View ATO Lodgment Program",
-         "url": "https://www.ato.gov.au/tax-and-super-professionals/for-tax-professionals/prepare-and-lodge/bas-agent-lodgment-program-2026-27",
-         "target": "_blank"
-        },
-        "style": "",
-        "booking": 0
-       }
-      ]
+      "text": "<p>Monthly</p>\n<h3>21st: Monthly BAS</h3>\n<p>Monthly activity statements lodge and pay by the 21st of the following month.</p>\n<p>Quarterly</p>\n<h3>28th: BAS</h3>\n<p>Quarterly BAS for self-lodgers: 28 Oct, 28 Feb, 28 Apr, 28 Jul.</p>\n<p>Agent Perk</p>\n<h3>Agent Lodgment Extensions</h3>\n<p>Registered agent electronic lodgment extends quarterly BAS due dates. Extension dates can change each year, check the current ATO BAS agent lodgment program.</p>\n<p><a href=\"https://www.ato.gov.au/tax-and-super-professionals/for-tax-professionals/prepare-and-lodge/bas-agent-lodgment-program-2026-27\" target=\"_blank\" rel=\"noopener\">View ATO Lodgment Program &rarr;</a></p>\n<p>Yearly</p>\n<h3>14 July: STP Finalisation</h3>\n<p>Finalise Single Touch Payroll data so employee income statements become \"tax ready\".</p>\n<p>Yearly</p>\n<h3>31 October: Tax Returns</h3>\n<p>Self-lodger deadline, or engage a registered agent by this date to extend to 15 May.</p>\n<p>Yearly</p>\n<h3>28 August: TPAR</h3>\n<p>Taxable Payments Annual Report for construction, cleaning, courier, IT and security businesses.</p>"
      }
     ]
    },
@@ -1563,7 +1498,8 @@
     "text": "Pick a time that suits you. Tell us what you are looking at, and we will explain what the numbers mean in plain English.",
     "button": "Book a time"
    }
-  ]
+  ],
+  "cta": false
  },
  "calculators": {
   "title": "Work it out in a minute",
@@ -1579,7 +1515,8 @@
     "acf_fc_layout": "calculators",
     "toolkits": 1
    }
-  ]
+  ],
+  "cta": false
  },
  "clarity-check": {
   "title": "Where do your books stand?",
@@ -1627,7 +1564,8 @@
     "text": "Pick a time that suits you. Tell us what you are looking at, and we will explain what the numbers mean in plain English.",
     "button": "Book a time"
    }
-  ]
+  ],
+  "cta": false
  },
  "resources": {
   "title": "Resources",

@@ -181,10 +181,10 @@ function botg_crumbs( $trail ) {
 	echo '</nav>';
 }
 
-/** The top band of every inner page. $extra is ready-made HTML. */
-function botg_hero( $title, $lead = '', $trail = array(), $extra = '' ) {
+/** The top band of every inner page. $extra is ready-made HTML. $crumb is the short name in the trail, if not the title. */
+function botg_hero( $title, $lead = '', $trail = array(), $extra = '', $crumb = '' ) {
 	echo '<section class="s-hero"><i class="blob a"></i><i class="blob b"></i><div class="wrap">';
-	botg_crumbs( array_merge( $trail, array( array( $title, '' ) ) ) );
+	botg_crumbs( array_merge( $trail, array( array( $crumb ? $crumb : $title, '' ) ) ) );
 	echo '<h1>' . esc_html( $title ) . '</h1>';
 	echo $lead ? '<p class="lead">' . esc_html( $lead ) . '</p>' : '';
 	echo $extra . '</div></section>'; // phpcs:ignore WordPress.Security.EscapeOutput
@@ -199,6 +199,16 @@ function botg_next_step() {
 	) );
 }
 
+/** Partners in list order: Xero and MYOB first, then A to Z. */
+function botg_partner_order( $posts ) {
+	$first = array( 'xero' => 0, 'myob' => 1 );
+	usort( $posts, function ( $a, $b ) use ( $first ) {
+		$rank = ( $first[ $a->post_name ] ?? 2 ) <=> ( $first[ $b->post_name ] ?? 2 );
+		return $rank ? $rank : strcasecmp( $a->post_title, $b->post_title );
+	} );
+	return $posts;
+}
+
 /** Heading and intro of a list page, from Theme options. */
 function botg_list_text( $key, $title, $lead ) {
 	return array( botg_option( $key . '_title', $title ), botg_option( $key . '_lead', $lead ) );
@@ -206,7 +216,7 @@ function botg_list_text( $key, $title, $lead ) {
 
 /** The sidebar card shown beside services, guides and posts. */
 function botg_consult_box() {
-	echo '<div class="box solid"><h4>Free consultation</h4><p>Tell us where you are. We reply within one business day.</p><a class="btn gold" ' . botg_book_attrs() . '>Book a time</a></div>'; // phpcs:ignore WordPress.Security.EscapeOutput
+	echo '<div class="box solid"><h4>Free consultation</h4><p>Tell us where you are. We reply within one business day.</p><a class="btn gold" ' . botg_book_attrs() . '>Get in touch</a></div>'; // phpcs:ignore WordPress.Security.EscapeOutput
 }
 
 function botg_author( $post_id ) {

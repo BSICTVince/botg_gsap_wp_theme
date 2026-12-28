@@ -110,6 +110,9 @@ function botg_setup_pages() {
 			if ( $wrote ) {
 				botg_fill( 'field_botg_page_hero_title', 'hero_title', $page['title'], $post->ID );
 				botg_fill( 'field_botg_page_hero_lead', 'hero_lead', $page['lead'], $post->ID );
+				if ( isset( $page['cta'] ) ) {
+					update_field( 'field_botg_page_show_cta', (int) $page['cta'], $post->ID );
+				}
 			}
 			$done += $wrote;
 			botg_fill_code( $post->ID, str_replace( '/', '-', $path ) );

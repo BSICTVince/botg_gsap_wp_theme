@@ -7,7 +7,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 	exit;
 }
 
-define( 'BOTG_VERSION', '0.1.0' );
+define( 'BOTG_VERSION', '0.1.1' );
 define( 'BOTG_DIR', get_template_directory() );
 define( 'BOTG_URI', get_template_directory_uri() );
 
