@@ -39,7 +39,7 @@ function botg_sections( $post_id ) {
 
 /** Prints sections (parent blocks). Each layout has its own file in template-parts/sections/. */
 function botg_render_sections( $rows ) {
-	$own_css = array( 'hero', 'ticker', 'team', 'services', 'advice', 'photo', 'image_text', 'logos', 'stories' );
+	$own_css = array( 'hero', 'ticker', 'team', 'services', 'advice', 'photo', 'clarity_teaser', 'image_text', 'logos', 'stories' );
 	foreach ( (array) $rows as $row ) {
 		if ( empty( $row['acf_fc_layout'] ) || ! empty( $row['hide'] ) ) {
 			continue;
@@ -85,6 +85,26 @@ function botg_img( $image, $class = '', $alt = null, $size = 'large', $attrs = a
 		$html .= ' ' . $key . '="' . esc_attr( $value ) . '"';
 	}
 	return '<img' . $html . '>';
+}
+
+/** The service's own words, for its folder on the Services page. */
+function botg_service_text( $post_id ) {
+	$text = botg_lead_and_body( $post_id )[0];
+	return $text ? wp_strip_all_tags( $text ) : botg_summary( $post_id, 400 );
+}
+
+/** Is this picture taller than it is wide? Same input as botg_img(). */
+function botg_is_tall( $image ) {
+	$size = is_numeric( $image ) ? wp_get_attachment_metadata( (int) $image ) : @getimagesize( BOTG_DIR . '/assets/images/' . $image );
+	$wide = $size['width'] ?? $size[0] ?? 0;
+	return $wide && ( $size['height'] ?? $size[1] ?? 0 ) > $wide;
+}
+
+/** A service's photo: its Photo field, then the theme's own photo for it, then the featured image. */
+function botg_service_photo( $post_id, $class = '' ) {
+	$photo = botg_field( 'photo', $post_id );
+	$photo = $photo ? $photo : ( botg_content( 'extras' )['services'][ get_post_field( 'post_name', $post_id ) ]['image'] ?? '' );
+	return $photo ? botg_img( $photo, $class ) : botg_cover( $post_id, $class, null, 'large' );
 }
 
 /** Featured image, or a stock photo picked by position so cards are never blank. */
@@ -192,4 +212,12 @@ function botg_consult_box() {
 function botg_author( $post_id ) {
 	$name = get_post_meta( $post_id, 'byline', true );
 	return $name ? $name : get_the_author_meta( 'display_name', (int) get_post_field( 'post_author', $post_id ) );
+}
+
+/** Google reviews (Weavit > Google Reviews) in the theme's colours. '' when not connected or Google sent none to show. */
+function botg_google_reviews( $limit = 5 ) {
+	if ( ! function_exists( 'weavit_google_reviews_list' ) || ! weavit_google_reviews_list( $limit ) ) {
+		return '';
+	}
+	return '<div class="google-reviews reveal">' . do_shortcode( '[weavit_google_reviews layout="grid" style="classic" cols="3" accent="#A80C7A" limit="' . (int) $limit . '"]' ) . '</div>';
 }

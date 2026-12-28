@@ -1,0 +1,34 @@
+/* ===== Services: stacked client files ===== */
+.sub .sv-jump { display:grid; grid-template-columns:repeat(auto-fit,minmax(min(100%,11rem),1fr)); gap:.75rem; margin-top:1.75rem; max-width:56rem; }
+.sub .sv-jump a { background:#fff; border-radius:.9rem; padding:.7rem 1rem; text-decoration:none; font-weight:700; color:var(--purple); border-top:3px solid var(--magenta); transition:transform .2s, box-shadow .2s; }
+.sub .sv-jump a:hover { transform:translateY(-4px); box-shadow:0 14px 24px -14px rgba(75,25,111,.6); }
+.sub .sv-jump small { display:block; font-size:.7rem; text-transform:uppercase; letter-spacing:.08em; color:var(--magenta); }
+.sub .sv { padding:3rem 0 4rem; }
+.sub .sv-file { margin-bottom:2.5rem; scroll-margin-top:6rem; transform-origin:50% 0; }
+.sub .sv-tab { display:inline-flex; gap:.6rem; align-items:center; padding:.55rem 1.4rem .5rem; border-radius:1rem 1rem 0 0; font-weight:700; font-size:.85rem; background:var(--paper); color:var(--ink2); border:1px solid var(--edge); border-bottom:0; position:relative; top:1px; }
+.sub .sv-tab b { color:var(--accent); }
+.sub .sv-sheet { display:grid; grid-template-columns:minmax(0,1fr); gap:2rem; background:var(--paper); color:var(--ink2); border:1px solid var(--edge); border-radius:0 1.5rem 1.5rem 1.5rem; padding:1.5rem; box-shadow:0 -12px 30px -18px rgba(44,15,66,.45); }
+.sub .sv-file.v0 { --paper:#fff; --edge:#e3d6ec; --ink2:var(--ink); --head:var(--purple); --accent:var(--magenta); --rule:#e3d6ec; }
+.sub .sv-file.v1 { --paper:var(--lilac); --edge:#dcc8ea; --ink2:var(--ink); --head:var(--purple); --accent:var(--magenta); --rule:#d5bfe5; }
+.sub .sv-file.v2 { --paper:var(--purple); --edge:var(--purple); --ink2:#fff; --head:#fff; --accent:var(--gold); --rule:#ffffff30; }
+.sub .sv-text h2 { color:var(--head); font-size:clamp(1.6rem,3.2vw,2.3rem); margin:.25rem 0 .75rem; }
+.sub .sv-when { display:inline-block; margin:0; font-size:.72rem; font-weight:800; text-transform:uppercase; letter-spacing:.1em; color:var(--accent); border:1.5px solid var(--accent); border-radius:999px; padding:.2rem .8rem; }
+.sub .sv-ticks { list-style:none; padding:0; margin:1.25rem 0 1.5rem; }
+.sub .sv-ticks li { display:flex; justify-content:space-between; gap:1rem; padding:.55rem 0; border-bottom:1px solid var(--rule); font-weight:600; font-size:.95rem; }
+.sub .sv-ticks li::after { content:"\2713"; color:var(--accent); font-weight:800; }
+.sub .sv-file.v2 .btn { background:var(--gold); color:var(--purple) !important; }
+.sub .sv-sheet figure { margin:0; min-height:14rem; border-radius:1rem; overflow:hidden; }
+.sub .sv-sheet figure img { width:100%; height:100%; object-fit:cover; display:block; }
+@media (min-width:900px) {
+  .sub .sv-sheet { grid-template-columns:minmax(0,1fr) minmax(0,1fr); padding:2.25rem; gap:2.5rem; }
+  .sub .sv-sheet figure { position:relative; }
+  .sub .sv-sheet figure img { position:absolute; inset:0; }
+  .sub .sv-tab { margin-left:calc(var(--i) * 12rem); }
+  .sub .sv-file:not(:first-child) .sv-sheet { border-radius:1.5rem; }
+}
+/* Stack only when a whole folder fits on screen */
+@media (min-width:900px) and (min-height:600px) and (prefers-reduced-motion:no-preference) {
+  .sub .sv-file { position:sticky; top:calc(clamp(2.5rem, 100vh - 42.5rem, 7.5rem) + var(--i) * 1.25rem); margin-bottom:65vh; }
+  .sub .sv-file:last-child { margin-bottom:0; }
+}
+.sub .sv-file { scroll-margin-top:8rem; }

@@ -194,6 +194,86 @@
             "append": ""
         },
         {
+            "key": "field_botg_options_service_cta_title",
+            "label": "Services: heading of the closing band",
+            "name": "service_cta_title",
+            "aria-label": "",
+            "type": "text",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "50",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "",
+            "maxlength": "",
+            "placeholder": "",
+            "prepend": "",
+            "append": ""
+        },
+        {
+            "key": "field_botg_options_service_cta_text",
+            "label": "Services: text of the closing band",
+            "name": "service_cta_text",
+            "aria-label": "",
+            "type": "text",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "50",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "",
+            "maxlength": "",
+            "placeholder": "",
+            "prepend": "",
+            "append": ""
+        },
+        {
+            "key": "field_botg_options_service_cta_button",
+            "label": "Services: button of the closing band",
+            "name": "service_cta_button",
+            "aria-label": "",
+            "type": "text",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "50",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "",
+            "maxlength": "",
+            "placeholder": "",
+            "prepend": "",
+            "append": ""
+        },
+        {
+            "key": "field_botg_options_service_cta_link",
+            "label": "Services: link of that button, for example \/clarity-check\/",
+            "name": "service_cta_link",
+            "aria-label": "",
+            "type": "text",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "50",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "",
+            "maxlength": "",
+            "placeholder": "",
+            "prepend": "",
+            "append": ""
+        },
+        {
             "key": "field_botg_options_integration_title",
             "label": "Partners: heading",
             "name": "integration_title",
@@ -478,6 +558,184 @@
             "message": "",
             "ui_on_text": "",
             "ui_off_text": ""
+        },
+        {
+            "key": "field_botg_options_tab_css",
+            "label": "List page CSS and JavaScript",
+            "name": "",
+            "aria-label": "",
+            "type": "tab",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "placement": "top",
+            "endpoint": 0,
+            "selected": 0
+        },
+        {
+            "key": "field_botg_options_service_css",
+            "label": "Services: CSS for this list page only",
+            "name": "service_css",
+            "aria-label": "",
+            "type": "textarea",
+            "instructions": "Loads on \/services\/ and nowhere else. Each single page has its own Custom CSS box.",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "botg-css",
+                "id": ""
+            },
+            "default_value": "",
+            "maxlength": "",
+            "rows": 12,
+            "placeholder": "",
+            "new_lines": ""
+        },
+        {
+            "key": "field_botg_options_service_js",
+            "label": "Services: JavaScript for this list page only",
+            "name": "service_js",
+            "aria-label": "",
+            "type": "textarea",
+            "instructions": "Runs on \/services\/ and nowhere else. Each single page has its own box.",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "botg-js",
+                "id": ""
+            },
+            "default_value": "",
+            "maxlength": "",
+            "rows": 12,
+            "placeholder": "",
+            "new_lines": ""
+        },
+        {
+            "key": "field_botg_options_integration_css",
+            "label": "Partners: CSS for this list page only",
+            "name": "integration_css",
+            "aria-label": "",
+            "type": "textarea",
+            "instructions": "Loads on \/partners\/ and nowhere else. Each single page has its own Custom CSS box.",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "botg-css",
+                "id": ""
+            },
+            "default_value": "",
+            "maxlength": "",
+            "rows": 12,
+            "placeholder": "",
+            "new_lines": ""
+        },
+        {
+            "key": "field_botg_options_integration_js",
+            "label": "Partners: JavaScript for this list page only",
+            "name": "integration_js",
+            "aria-label": "",
+            "type": "textarea",
+            "instructions": "Runs on \/partners\/ and nowhere else. Each single page has its own box.",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "botg-js",
+                "id": ""
+            },
+            "default_value": "",
+            "maxlength": "",
+            "rows": 12,
+            "placeholder": "",
+            "new_lines": ""
+        },
+        {
+            "key": "field_botg_options_guide_css",
+            "label": "Guides: CSS for this list page only",
+            "name": "guide_css",
+            "aria-label": "",
+            "type": "textarea",
+            "instructions": "Loads on \/guides\/ and nowhere else. Each single page has its own Custom CSS box.",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "botg-css",
+                "id": ""
+            },
+            "default_value": "",
+            "maxlength": "",
+            "rows": 12,
+            "placeholder": "",
+            "new_lines": ""
+        },
+        {
+            "key": "field_botg_options_guide_js",
+            "label": "Guides: JavaScript for this list page only",
+            "name": "guide_js",
+            "aria-label": "",
+            "type": "textarea",
+            "instructions": "Runs on \/guides\/ and nowhere else. Each single page has its own box.",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "botg-js",
+                "id": ""
+            },
+            "default_value": "",
+            "maxlength": "",
+            "rows": 12,
+            "placeholder": "",
+            "new_lines": ""
+        },
+        {
+            "key": "field_botg_options_testimonial_css",
+            "label": "Testimonials: CSS for this list page only",
+            "name": "testimonial_css",
+            "aria-label": "",
+            "type": "textarea",
+            "instructions": "Loads on \/testimonials\/ and nowhere else. Each single page has its own Custom CSS box.",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "botg-css",
+                "id": ""
+            },
+            "default_value": "",
+            "maxlength": "",
+            "rows": 12,
+            "placeholder": "",
+            "new_lines": ""
+        },
+        {
+            "key": "field_botg_options_testimonial_js",
+            "label": "Testimonials: JavaScript for this list page only",
+            "name": "testimonial_js",
+            "aria-label": "",
+            "type": "textarea",
+            "instructions": "Runs on \/testimonials\/ and nowhere else. Each single page has its own box.",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "botg-js",
+                "id": ""
+            },
+            "default_value": "",
+            "maxlength": "",
+            "rows": 12,
+            "placeholder": "",
+            "new_lines": ""
         }
     ],
     "location": [
@@ -501,5 +759,5 @@
     "display_title": "",
     "allow_ai_access": false,
     "ai_description": "",
-    "modified": 1798454738
+    "modified": 1798463961
 }

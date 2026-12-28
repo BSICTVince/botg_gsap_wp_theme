@@ -135,6 +135,29 @@
   "button": "Book a free consultation"
  },
  {
+  "acf_fc_layout": "clarity_teaser",
+  "eyebrow": "Free Clarity Check",
+  "title": "Where do your books stand?",
+  "text": "Answer nine quick questions and see a first snapshot of your records, BAS, payroll and cash.",
+  "items": [
+   {
+    "title": "Takes about 2 minutes"
+   },
+   {
+    "title": "See your score straight away"
+   },
+   {
+    "title": "A Perth bookkeeper reviews your answers and emails you a plain English result"
+   }
+  ],
+  "link": {
+   "title": "Start the free check",
+   "url": "/clarity-check/",
+   "target": ""
+  },
+  "image": "live/shoebox.jpg"
+ },
+ {
   "acf_fc_layout": "image_text",
   "title": "Why use a registered BAS agent?",
   "text": "<p>Only registered BAS agents can legally lodge your BAS for a fee. We are registered with the Tax Practitioners Board, so your lodgements and advice are covered.</p>",

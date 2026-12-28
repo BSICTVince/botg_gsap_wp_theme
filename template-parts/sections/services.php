@@ -1,4 +1,4 @@
-<?php /** Services: a sideways slideshow on computers (assets/js/home.js), a grid on phones. */ ?>
+<?php /** Services: a sideways slideshow on computers (the JavaScript box of the homepage), a grid on phones. */ ?>
 <section<?php echo botg_anchor( $args, 'services' ); // phpcs:ignore ?> data-deck class="py-16 lg:py-24 bg-lilac">
 	<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
 		<h2 class="reveal text-3xl sm:text-4xl font-extrabold text-purple mb-3"><?php echo esc_html( $args['title'] ?? '' ); ?></h2>

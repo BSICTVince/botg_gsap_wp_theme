@@ -50,9 +50,7 @@ add_action( 'wp_enqueue_scripts', function () {
 		$deps = array( 'botg-scrolltrigger' );
 	}
 	$js( 'botg-site', 'site.js', $deps );
-	if ( is_front_page() ) {
-		$js( 'botg-home', 'home.js', array( 'botg-site' ) );
-	} elseif ( $deps ) {
+	if ( $deps && ! is_front_page() ) {
 		$js( 'botg-anim', 'anim.js', array( 'botg-site' ) );
 	}
 }, 20 );
@@ -68,6 +66,9 @@ add_filter( 'body_class', function ( $classes ) {
 add_action( 'pre_get_posts', function ( $query ) {
 	if ( ! is_admin() && $query->is_main_query() && $query->is_post_type_archive( array( 'guide', 'integration', 'service', 'testimonial' ) ) ) {
 		$query->set( 'posts_per_page', 100 );
+		if ( $query->is_post_type_archive( 'integration' ) && ! $query->get( 'orderby' ) ) {
+			$query->set( 'orderby', array( 'menu_order' => 'ASC', 'ID' => 'ASC' ) ); // Xero first, not newest first.
+		}
 	}
 } );
 

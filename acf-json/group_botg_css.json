@@ -1,0 +1,117 @@
+{
+    "key": "group_botg_css",
+    "title": "Custom CSS and JavaScript",
+    "fields": [
+        {
+            "key": "field_botg_css_page_css",
+            "label": "CSS for this page only",
+            "name": "page_css",
+            "aria-label": "",
+            "type": "textarea",
+            "instructions": "Loads on this page and nowhere else. Write plain CSS, without a style tag. Use {theme} for the address of the theme folder, for example url({theme}\/assets\/images\/photo.jpg). An empty box uses the theme’s own CSS for this page, if it has some.",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "botg-css",
+                "id": ""
+            },
+            "default_value": "",
+            "maxlength": "",
+            "rows": 12,
+            "placeholder": "",
+            "new_lines": ""
+        },
+        {
+            "key": "field_botg_css_page_js",
+            "label": "JavaScript for this page only",
+            "name": "page_js",
+            "aria-label": "",
+            "type": "textarea",
+            "instructions": "Runs on this page and nowhere else, after the theme’s scripts, so GSAP is ready to use. Write plain JavaScript, without a script tag. An empty box uses the theme’s own script for this page, if it has one.",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "botg-js",
+                "id": ""
+            },
+            "default_value": "",
+            "maxlength": "",
+            "rows": 12,
+            "placeholder": "",
+            "new_lines": ""
+        }
+    ],
+    "location": [
+        [
+            {
+                "param": "post_type",
+                "operator": "==",
+                "value": "page"
+            }
+        ],
+        [
+            {
+                "param": "post_type",
+                "operator": "==",
+                "value": "post"
+            }
+        ],
+        [
+            {
+                "param": "post_type",
+                "operator": "==",
+                "value": "service"
+            }
+        ],
+        [
+            {
+                "param": "post_type",
+                "operator": "==",
+                "value": "integration"
+            }
+        ],
+        [
+            {
+                "param": "post_type",
+                "operator": "==",
+                "value": "guide"
+            }
+        ],
+        [
+            {
+                "param": "post_type",
+                "operator": "==",
+                "value": "testimonial"
+            }
+        ],
+        [
+            {
+                "param": "post_type",
+                "operator": "==",
+                "value": "team_member"
+            }
+        ],
+        [
+            {
+                "param": "post_type",
+                "operator": "==",
+                "value": "bootg_calculator"
+            }
+        ]
+    ],
+    "menu_order": 100,
+    "position": "normal",
+    "style": "default",
+    "label_placement": "top",
+    "instruction_placement": "label",
+    "hide_on_screen": "",
+    "active": true,
+    "description": "",
+    "show_in_rest": 0,
+    "display_title": "",
+    "allow_ai_access": false,
+    "ai_description": "",
+    "modified": 1798463124
+}

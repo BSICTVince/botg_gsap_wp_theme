@@ -4,6 +4,7 @@ $form_id = botg_clarity_form_id();
 if ( ! $form_id ) {
 	return;
 }
+botg_need_code( 'clarity-check', '.cc-' ); // On another page, bring its styles and script along.
 $questions = array();
 $details   = array();
 foreach ( bootg_get_form_schema( $form_id ) as $field ) {
@@ -13,7 +14,6 @@ foreach ( bootg_get_form_schema( $form_id ) as $field ) {
 		$details[] = $field;
 	}
 }
-wp_enqueue_script( 'botg-clarity', BOTG_URI . '/assets/js/clarity.js', array( 'botg-site' ), botg_ver( 'assets/js/clarity.js' ), true );
 ?>
 <section<?php echo botg_anchor( $args ); // phpcs:ignore ?> class="cc"><div class="wrap"><div class="cc-card">
 	<aside class="cc-desk" aria-hidden="true">

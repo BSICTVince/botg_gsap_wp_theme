@@ -93,6 +93,9 @@ function botg_sync_field_groups() {
 /** Homepage sections. */
 function botg_setup_home() {
 	$home = (int) get_option( 'page_on_front' );
+	if ( $home ) {
+		botg_fill_code( $home, 'home' );
+	}
 	return $home && botg_fill( 'field_botg_home_sections', 'sections', botg_content( 'home' ), $home ) ? 'Homepage: sections filled.' : 'Homepage: already filled, left alone.';
 }
 
@@ -109,6 +112,7 @@ function botg_setup_pages() {
 				botg_fill( 'field_botg_page_hero_lead', 'hero_lead', $page['lead'], $post->ID );
 			}
 			$done += $wrote;
+			botg_fill_code( $post->ID, str_replace( '/', '-', $path ) );
 		}
 	}
 	return $done . ' pages filled.';
@@ -126,6 +130,7 @@ function botg_setup_details() {
 			botg_fill( 'field_botg_service_ticks', 'ticks', array_map( function ( $line ) {
 				return array( 'text' => $line );
 			}, $service['lines'] ), $post->ID );
+			botg_fill( 'field_botg_service_photo', 'photo', botg_import_image( $service['image'] ), $post->ID );
 			if ( ! has_post_thumbnail( $post->ID ) ) {
 				set_post_thumbnail( $post->ID, botg_import_image( $service['image'] ) );
 			}
@@ -152,6 +157,9 @@ function botg_setup_options() {
 	botg_fill( 'field_botg_options_certs', 'certs', array_map( function ( $file ) {
 		return array( 'image' => 'partners/' . $file . ( 'icb-member' === $file ? '.jpg' : '.png' ), 'name' => ucwords( str_replace( '-', ' ', $file ) ) );
 	}, $certs ), 'option' );
+	foreach ( botg_code_lists() as $type => $file ) {
+		botg_fill_code( 'option', $file, $type );
+	}
 	return 'Theme options checked.';
 }
 

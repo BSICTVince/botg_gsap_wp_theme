@@ -47,7 +47,33 @@
     "blocks": [
      {
       "acf_fc_layout": "text",
-      "text": "<p>We provide peace of mind and high quality bookkeeping services to every client. We empower you to make the best possible decisions for your business by providing you the tools and information you need.</p>\n<p>Company Values</p>\n<h3>Personal Integrity</h3>\n<h3>Professional Ethics</h3>\n<h3>Accuracy</h3>\n<h3>Accountability</h3>\n<h3>Commitment</h3>\n<h3>Excellent Customer Service</h3>\n<h3>Positive Attitude</h3>"
+      "text": "<p>We provide peace of mind and high quality bookkeeping services to every client. We empower you to make the best possible decisions for your business by providing you the tools and information you need.</p>\n<h3>Company values</h3>"
+     },
+     {
+      "acf_fc_layout": "checklist",
+      "items": [
+       {
+        "text": "Personal Integrity"
+       },
+       {
+        "text": "Professional Ethics"
+       },
+       {
+        "text": "Accuracy"
+       },
+       {
+        "text": "Accountability"
+       },
+       {
+        "text": "Commitment"
+       },
+       {
+        "text": "Excellent Customer Service"
+       },
+       {
+        "text": "Positive Attitude"
+       }
+      ]
      }
     ],
     "blocks_right": [
@@ -66,13 +92,27 @@
     "blocks": [
      {
       "acf_fc_layout": "text",
-      "text": "<p>Natalie founded Bookkeeping On The Go in 2002, driven by a vision to help business owners succeed through high quality service and expert advice, a promise she's kept every day since. She and her team are registered BAS Agents with the Tax Practitioners Board, hold a Certificate IV in Bookkeeping, and carry Professional Indemnity Insurance, so you can feel confident in the support and knowledge guiding your business toward success.</p>\n<a href=\"https://www.linkedin.com/in/natalie-adams-0159b582\" target=\"_blank\" rel=\"noopener\" class=\"btn btn-outline px-6 py-3 text-sm\">\nConnect on LinkedIn\n</a>\n<p>Our Certifications &amp; Partnerships</p>"
+      "text": "<p>Natalie founded Bookkeeping On The Go in 2002, driven by a vision to help business owners succeed through high quality service and expert advice, a promise she's kept every day since. She and her team are registered BAS Agents with the Tax Practitioners Board, hold a Certificate IV in Bookkeeping, and carry Professional Indemnity Insurance, so you can feel confident in the support and knowledge guiding your business toward success.</p>"
+     },
+     {
+      "acf_fc_layout": "buttons",
+      "items": [
+       {
+        "link": {
+         "title": "Connect on LinkedIn",
+         "url": "https://www.linkedin.com/in/natalie-adams-0159b582",
+         "target": "_blank"
+        },
+        "style": "",
+        "booking": 0
+       }
+      ]
      }
     ],
     "blocks_right": [
      {
       "acf_fc_layout": "image",
-      "image": "photos/364.jpg"
+      "image": "live/natalie.jpg"
      }
     ]
    },
@@ -85,7 +125,30 @@
     "blocks": [
      {
       "acf_fc_layout": "text",
-      "text": "<p>Working with us is like adding a member to your team. We're invested in your success, and bring our best to help you succeed. Set up a free consultation to learn more about how we can work together to achieve your goals.</p>\n<a href=\"/contact/\" class=\"btn btn-primary px-7 py-3.5 text-base\">Contact Us</a>\n<a href=\"tel:0862490115\" class=\"btn btn-outline-light px-7 py-3.5 text-base\">Call 08 6249 0115</a>"
+      "text": "<p>Working with us is like adding a member to your team. We're invested in your success, and bring our best to help you succeed. Set up a free consultation to learn more about how we can work together to achieve your goals.</p>"
+     },
+     {
+      "acf_fc_layout": "buttons",
+      "items": [
+       {
+        "link": {
+         "title": "Contact Us",
+         "url": "/contact/",
+         "target": ""
+        },
+        "style": "",
+        "booking": 0
+       },
+       {
+        "link": {
+         "title": "Call 08 6249 0115",
+         "url": "tel:0862490115",
+         "target": ""
+        },
+        "style": "",
+        "booking": 0
+       }
+      ]
      }
     ],
     "blocks_right": [
@@ -154,7 +217,30 @@
     "blocks": [
      {
       "acf_fc_layout": "text",
-      "text": "<p>Get in touch for a free, no-obligation consultation today.</p>\n<a href=\"/contact/\" class=\"btn btn-primary px-7 py-3.5 text-base\">Contact Us</a>\n<a href=\"tel:0862490115\" class=\"btn btn-outline-light px-7 py-3.5 text-base\">Call 08 6249 0115</a>"
+      "text": "<p>Get in touch for a free, no-obligation consultation today.</p>"
+     },
+     {
+      "acf_fc_layout": "buttons",
+      "items": [
+       {
+        "link": {
+         "title": "Contact Us",
+         "url": "/contact/",
+         "target": ""
+        },
+        "style": "",
+        "booking": 0
+       },
+       {
+        "link": {
+         "title": "Call 08 6249 0115",
+         "url": "tel:0862490115",
+         "target": ""
+        },
+        "style": "",
+        "booking": 0
+       }
+      ]
      }
     ],
     "blocks_right": [
@@ -242,7 +328,30 @@
     "blocks": [
      {
       "acf_fc_layout": "text",
-      "text": "<p>Get in touch for a free, no-obligation consultation today.</p>\n<a href=\"/contact/\" class=\"btn btn-primary px-7 py-3.5 text-base\">Contact Us</a>\n<a href=\"tel:0862490115\" class=\"btn btn-outline-light px-7 py-3.5 text-base\">Call 08 6249 0115</a>"
+      "text": "<p>Get in touch for a free, no-obligation consultation today.</p>"
+     },
+     {
+      "acf_fc_layout": "buttons",
+      "items": [
+       {
+        "link": {
+         "title": "Contact Us",
+         "url": "/contact/",
+         "target": ""
+        },
+        "style": "",
+        "booking": 0
+       },
+       {
+        "link": {
+         "title": "Call 08 6249 0115",
+         "url": "tel:0862490115",
+         "target": ""
+        },
+        "style": "",
+        "booking": 0
+       }
+      ]
      }
     ],
     "blocks_right": [
@@ -271,8 +380,47 @@
     "background": "white",
     "blocks": [
      {
+      "acf_fc_layout": "facts",
+      "items": [
+       {
+        "title": "Every month: 21st, Monthly BAS",
+        "text": "Monthly activity statements lodge and pay by the 21st of the following month."
+       },
+       {
+        "title": "Every quarter: 28th, BAS",
+        "text": "Quarterly BAS for self-lodgers: 28 Oct, 28 Feb, 28 Apr, 28 Jul."
+       },
+       {
+        "title": "Every year: 14 July, STP finalisation",
+        "text": "Finalise Single Touch Payroll data so employee income statements become \"tax ready\"."
+       },
+       {
+        "title": "Every year: 28 August, TPAR",
+        "text": "Taxable Payments Annual Report for construction, cleaning, courier, IT and security businesses."
+       },
+       {
+        "title": "Every year: 31 October, tax returns",
+        "text": "Self-lodger deadline, or engage a registered agent by this date to extend to 15 May."
+       }
+      ]
+     },
+     {
       "acf_fc_layout": "text",
-      "text": "Monthly\n<h3>21st, Monthly BAS</h3>\n<p>Monthly activity statements lodge and pay by the 21st of the following month.</p>\nQuarterly\n<h3>28th, BAS</h3>\n<p>Quarterly BAS for self-lodgers: 28 Oct, 28 Feb, 28 Apr, 28 Jul.</p>\n<a href=\"https://www.ato.gov.au/tax-and-super-professionals/for-tax-professionals/prepare-and-lodge/bas-agent-lodgment-program-2026-27\" target=\"_blank\" rel=\"noopener\" class=\"bg-mist rounded-xl border border-slate-200 p-7 flex flex-col service-block reveal reveal-d2 hover:border-action hover:shadow-md transition-all\">\nAgent Perk\n<h3>Agent Lodgment Extensions</h3>\n<p>Registered agent electronic lodgment extends quarterly BAS due dates. Extension dates can change each year, check the current ATO BAS agent lodgment program.</p>\nView ATO Lodgment Program &rarr;</a>\nYearly\n<h3>14 July, STP Finalisation</h3>\n<p>Finalise Single Touch Payroll data so employee income statements become &quot;tax ready&quot;.</p>\nYearly\n<h3>31 October, Tax Returns</h3>\n<p>Self-lodger deadline, or engage a registered agent by this date to extend to 15 May.</p>\nYearly\n<h3>28 August, TPAR</h3>\n<p>Taxable Payments Annual Report for construction, cleaning, courier, IT and security businesses.</p>"
+      "text": "<h3>Agent lodgment extensions</h3>\n<p>Registered agent electronic lodgment extends quarterly BAS due dates. Extension dates can change each year, check the current ATO BAS agent lodgment program.</p>"
+     },
+     {
+      "acf_fc_layout": "buttons",
+      "items": [
+       {
+        "link": {
+         "title": "View ATO Lodgment Program",
+         "url": "https://www.ato.gov.au/tax-and-super-professionals/for-tax-professionals/prepare-and-lodge/bas-agent-lodgment-program-2026-27",
+         "target": "_blank"
+        },
+        "style": "",
+        "booking": 0
+       }
+      ]
      }
     ]
    },
@@ -285,7 +433,30 @@
     "blocks": [
      {
       "acf_fc_layout": "text",
-      "text": "<p>Get in touch for a free, no-obligation consultation today.</p>\n<a href=\"/contact/\" class=\"btn btn-primary px-7 py-3.5 text-base\">Contact Us</a>\n<a href=\"tel:0862490115\" class=\"btn btn-outline-light px-7 py-3.5 text-base\">Call 08 6249 0115</a>"
+      "text": "<p>Get in touch for a free, no-obligation consultation today.</p>"
+     },
+     {
+      "acf_fc_layout": "buttons",
+      "items": [
+       {
+        "link": {
+         "title": "Contact Us",
+         "url": "/contact/",
+         "target": ""
+        },
+        "style": "",
+        "booking": 0
+       },
+       {
+        "link": {
+         "title": "Call 08 6249 0115",
+         "url": "tel:0862490115",
+         "target": ""
+        },
+        "style": "",
+        "booking": 0
+       }
+      ]
      }
     ]
    }
@@ -362,7 +533,30 @@
     "blocks": [
      {
       "acf_fc_layout": "text",
-      "text": "<p>In line with the Tax Agent Services Act 2009, our policy and disclosure statements are available for you to read:</p>\n<a href=\"/wp-content/uploads/2026/10/policy-statement.pdf\" class=\"btn btn-outline px-5 py-2.5 text-sm\" download rel=\"noopener\">Policy Statement</a><a href=\"/wp-content/uploads/2026/10/tasa-2009-disclosure.pdf\" class=\"btn btn-outline px-5 py-2.5 text-sm\" download rel=\"noopener\">TASA 2009 Disclosure</a>"
+      "text": "<p>In line with the Tax Agent Services Act 2009, our policy and disclosure statements are available for you to read:</p>"
+     },
+     {
+      "acf_fc_layout": "buttons",
+      "items": [
+       {
+        "link": {
+         "title": "Policy Statement",
+         "url": "/wp-content/uploads/2026/10/policy-statement.pdf",
+         "target": "_blank"
+        },
+        "style": "",
+        "booking": 0
+       },
+       {
+        "link": {
+         "title": "TASA 2009 Disclosure",
+         "url": "/wp-content/uploads/2026/10/tasa-2009-disclosure.pdf",
+         "target": "_blank"
+        },
+        "style": "",
+        "booking": 0
+       }
+      ]
      }
     ],
     "blocks_right": [
@@ -381,7 +575,30 @@
     "blocks": [
      {
       "acf_fc_layout": "text",
-      "text": "<p>Get in touch for a free, no-obligation consultation today.</p>\n<a href=\"/contact/\" class=\"btn btn-primary px-7 py-3.5 text-base\">Contact Us</a>\n<a href=\"tel:0862490115\" class=\"btn btn-outline-light px-7 py-3.5 text-base\">Call 08 6249 0115</a>"
+      "text": "<p>Get in touch for a free, no-obligation consultation today.</p>"
+     },
+     {
+      "acf_fc_layout": "buttons",
+      "items": [
+       {
+        "link": {
+         "title": "Contact Us",
+         "url": "/contact/",
+         "target": ""
+        },
+        "style": "",
+        "booking": 0
+       },
+       {
+        "link": {
+         "title": "Call 08 6249 0115",
+         "url": "tel:0862490115",
+         "target": ""
+        },
+        "style": "",
+        "booking": 0
+       }
+      ]
      }
     ],
     "blocks_right": [
@@ -412,7 +629,7 @@
     "blocks": [
      {
       "acf_fc_layout": "text",
-      "text": "<ul>\n<li>21 Aug, Monthly BAS due: lodge and pay July 2026 monthly activity statement</li>\n<li>25 Aug, Quarterly BAS (Q4): registered BAS/tax agent electronic lodgement extension</li>\n<li>28 Aug, TPAR due: Taxable Payments Annual Report for FY2025–26 (construction, cleaning, courier, IT, security)</li>\n</ul>"
+      "text": "<ul>\n<li>21 Aug, Monthly BAS due: lodge and pay July 2026 monthly activity statement</li>\n<li>25 Aug, Quarterly BAS (Q4): registered BAS/tax agent electronic lodgement extension</li>\n<li>28 Aug, TPAR due: Taxable Payments Annual Report for FY2025-26 (construction, cleaning, courier, IT, security)</li>\n</ul>"
      }
     ]
    },
@@ -438,7 +655,7 @@
     "blocks": [
      {
       "acf_fc_layout": "text",
-      "text": "<ul>\n<li>21 Oct, Monthly BAS due: lodge and pay September 2026 activity statement</li>\n<li>28 Oct, Quarterly BAS due (Q1: Jul, Sep 2026) for self-lodgers, plus PAYG instalment notice</li>\n<li>31 Oct, Company, individual, trust &amp; partnership tax returns due for FY2025–26 self-lodgers; also the deadline to engage a registered tax agent for extended lodgement to 15 May 2027</li>\n</ul>"
+      "text": "<ul>\n<li>21 Oct, Monthly BAS due: lodge and pay September 2026 activity statement</li>\n<li>28 Oct, Quarterly BAS due (Q1: Jul to Sep 2026) for self-lodgers, plus PAYG instalment notice</li>\n<li>31 Oct, Company, individual, trust &amp; partnership tax returns due for FY2025-26 self-lodgers; also the deadline to engage a registered tax agent for extended lodgement to 15 May 2027</li>\n</ul>"
      }
     ]
    },
@@ -477,7 +694,7 @@
     "blocks": [
      {
       "acf_fc_layout": "text",
-      "text": "<ul>\n<li>15 Jan, Large/medium trust tax returns due (income over $10M, FY2026–27)</li>\n<li>Note, No standard monthly BAS: December and January BAS both due 21 February 2027</li>\n</ul>"
+      "text": "<ul>\n<li>15 Jan, Large/medium trust tax returns due (income over $10M, FY2026-27)</li>\n<li>Note, No standard monthly BAS: December and January BAS both due 21 February 2027</li>\n</ul>"
      }
     ]
    },
@@ -490,7 +707,7 @@
     "blocks": [
      {
       "acf_fc_layout": "text",
-      "text": "<ul>\n<li>21 Feb, Monthly BAS due: December 2026 AND January 2027 activity statements both due</li>\n<li>28 Feb, Individual &amp; trust tax returns (FY2026–27) where prior year liability was $20,000+; Quarterly BAS due (Q2) for self-lodgers</li>\n</ul>"
+      "text": "<ul>\n<li>21 Feb, Monthly BAS due: December 2026 AND January 2027 activity statements both due</li>\n<li>28 Feb, Individual &amp; trust tax returns (FY2026-27) where prior year liability was $20,000+; Quarterly BAS due (Q2) for self-lodgers</li>\n</ul>"
      }
     ]
    },
@@ -516,7 +733,7 @@
     "blocks": [
      {
       "acf_fc_layout": "text",
-      "text": "<ul>\n<li>01 Apr, New FBT year begins (1 April 2027 – 31 March 2028)</li>\n<li>21 Apr, Monthly BAS due: lodge and pay March 2027 activity statement</li>\n<li>28 Apr, Quarterly BAS due (Q3: Jan, Mar 2027) for self-lodgers, plus PAYG instalment notice</li>\n</ul>"
+      "text": "<ul>\n<li>01 Apr, New FBT year begins (1 April 2027 to 31 March 2028)</li>\n<li>21 Apr, Monthly BAS due: lodge and pay March 2027 activity statement</li>\n<li>28 Apr, Quarterly BAS due (Q3: Jan to Mar 2027) for self-lodgers, plus PAYG instalment notice</li>\n</ul>"
      }
     ]
    },
@@ -529,7 +746,7 @@
     "blocks": [
      {
       "acf_fc_layout": "text",
-      "text": "<ul>\n<li>15 May, Tax returns FY2026–27 via registered tax agent (standard concession)</li>\n<li>21 May, Monthly BAS due; FBT return and payment due (paper lodgement)</li>\n<li>26 May, Quarterly BAS (Q3): registered agent electronic lodgement extension</li>\n</ul>"
+      "text": "<ul>\n<li>15 May, Tax returns FY2026-27 via registered tax agent (standard concession)</li>\n<li>21 May, Monthly BAS due; FBT return and payment due (paper lodgement)</li>\n<li>26 May, Quarterly BAS (Q3): registered agent electronic lodgement extension</li>\n</ul>"
      }
     ]
    },
@@ -555,7 +772,7 @@
     "blocks": [
      {
       "acf_fc_layout": "text",
-      "text": "<ul>\n<li>14 Jul, STP finalisation due for FY2026–27 (marks employee income statements &quot;tax ready&quot; in myGov)</li>\n<li>21 Jul, Monthly BAS due: lodge and pay June 2027 activity statement</li>\n<li>28 Jul, Quarterly BAS due (Q4) for self-lodgers; payroll tax annual reconciliation due in most states</li>\n<li>30 Aug, TPAR due for FY2026–27 (construction, cleaning, courier, road freight, IT, security)</li>\n</ul>"
+      "text": "<ul>\n<li>14 Jul, STP finalisation due for FY2026-27 (marks employee income statements &quot;tax ready&quot; in myGov)</li>\n<li>21 Jul, Monthly BAS due: lodge and pay June 2027 activity statement</li>\n<li>28 Jul, Quarterly BAS due (Q4) for self-lodgers; payroll tax annual reconciliation due in most states</li>\n<li>30 Aug, TPAR due for FY2026-27 (construction, cleaning, courier, road freight, IT, security)</li>\n</ul>"
      }
     ]
    },
@@ -568,7 +785,30 @@
     "blocks": [
      {
       "acf_fc_layout": "text",
-      "text": "<p>Get in touch for a free, no-obligation consultation today.</p>\n<a href=\"/contact/\" class=\"btn btn-primary px-7 py-3.5 text-base\">Contact Us</a>\n<a href=\"tel:0862490115\" class=\"btn btn-outline-light px-7 py-3.5 text-base\">Call 08 6249 0115</a>"
+      "text": "<p>Get in touch for a free, no-obligation consultation today.</p>"
+     },
+     {
+      "acf_fc_layout": "buttons",
+      "items": [
+       {
+        "link": {
+         "title": "Contact Us",
+         "url": "/contact/",
+         "target": ""
+        },
+        "style": "",
+        "booking": 0
+       },
+       {
+        "link": {
+         "title": "Call 08 6249 0115",
+         "url": "tel:0862490115",
+         "target": ""
+        },
+        "style": "",
+        "booking": 0
+       }
+      ]
      }
     ]
    }
@@ -681,8 +921,21 @@
    },
    {
     "acf_fc_layout": "content",
-    "title": "Security",
+    "title": "Our newsletter and Excel templates",
     "background": "white",
+    "columns": "1",
+    "width": "narrow",
+    "blocks": [
+     {
+      "acf_fc_layout": "text",
+      "text": "<p>You can join our newsletter through a form on this website. To download our free Excel templates, we ask for your name and email address, and for your agreement to receive the newsletter.</p>\n<ul>\n<li>We keep your name, your email address and the form or template you used.</li>\n<li>We use them to send you the newsletter and to let you download the templates.</li>\n<li>You can stop the newsletter at any time by using the unsubscribe link in the email or by contacting us.</li>\n</ul>"
+     }
+    ]
+   },
+   {
+    "acf_fc_layout": "content",
+    "title": "Security",
+    "background": "tint",
     "columns": "1",
     "width": "narrow",
     "blocks": [
@@ -695,7 +948,7 @@
    {
     "acf_fc_layout": "content",
     "title": "How we use cookies",
-    "background": "tint",
+    "background": "white",
     "columns": "1",
     "width": "narrow",
     "blocks": [
@@ -708,7 +961,7 @@
    {
     "acf_fc_layout": "content",
     "title": "Links to other websites",
-    "background": "white",
+    "background": "tint",
     "columns": "1",
     "width": "narrow",
     "blocks": [
@@ -721,7 +974,7 @@
    {
     "acf_fc_layout": "content",
     "title": "Controlling your personal information",
-    "background": "tint",
+    "background": "white",
     "columns": "1",
     "width": "narrow",
     "blocks": [
@@ -734,13 +987,36 @@
    {
     "acf_fc_layout": "content",
     "title": "Questions about your data?",
-    "background": "white",
+    "background": "tint",
     "columns": "1",
     "width": "narrow",
     "blocks": [
      {
       "acf_fc_layout": "text",
-      "text": "<p>Get in touch for a free, no-obligation consultation today.</p>\n<a href=\"/contact/\" class=\"btn btn-primary px-7 py-3.5 text-base\">Contact Us</a>\n<a href=\"tel:0862490115\" class=\"btn btn-outline-light px-7 py-3.5 text-base\">Call 08 6249 0115</a>"
+      "text": "<p>Get in touch for a free, no-obligation consultation today.</p>"
+     },
+     {
+      "acf_fc_layout": "buttons",
+      "items": [
+       {
+        "link": {
+         "title": "Contact Us",
+         "url": "/contact/",
+         "target": ""
+        },
+        "style": "",
+        "booking": 0
+       },
+       {
+        "link": {
+         "title": "Call 08 6249 0115",
+         "url": "tel:0862490115",
+         "target": ""
+        },
+        "style": "",
+        "booking": 0
+       }
+      ]
      }
     ]
    }
@@ -929,7 +1205,30 @@
     "blocks": [
      {
       "acf_fc_layout": "text",
-      "text": "<p>Get in touch for a free, no-obligation consultation today.</p>\n<a href=\"/contact/\" class=\"btn btn-primary px-7 py-3.5 text-base\">Contact Us</a>\n<a href=\"tel:0862490115\" class=\"btn btn-outline-light px-7 py-3.5 text-base\">Call 08 6249 0115</a>"
+      "text": "<p>Get in touch for a free, no-obligation consultation today.</p>"
+     },
+     {
+      "acf_fc_layout": "buttons",
+      "items": [
+       {
+        "link": {
+         "title": "Contact Us",
+         "url": "/contact/",
+         "target": ""
+        },
+        "style": "",
+        "booking": 0
+       },
+       {
+        "link": {
+         "title": "Call 08 6249 0115",
+         "url": "tel:0862490115",
+         "target": ""
+        },
+        "style": "",
+        "booking": 0
+       }
+      ]
      }
     ]
    }
@@ -992,7 +1291,30 @@
     "blocks": [
      {
       "acf_fc_layout": "text",
-      "text": "<p>Get in touch for a free, no-obligation consultation today.</p>\n<a href=\"/contact/\" class=\"btn btn-primary px-7 py-3.5 text-base\">Contact Us</a>\n<a href=\"tel:0862490115\" class=\"btn btn-outline-light px-7 py-3.5 text-base\">Call 08 6249 0115</a>"
+      "text": "<p>Get in touch for a free, no-obligation consultation today.</p>"
+     },
+     {
+      "acf_fc_layout": "buttons",
+      "items": [
+       {
+        "link": {
+         "title": "Contact Us",
+         "url": "/contact/",
+         "target": ""
+        },
+        "style": "",
+        "booking": 0
+       },
+       {
+        "link": {
+         "title": "Call 08 6249 0115",
+         "url": "tel:0862490115",
+         "target": ""
+        },
+        "style": "",
+        "booking": 0
+       }
+      ]
      }
     ],
     "blocks_right": [
@@ -1080,7 +1402,30 @@
     "blocks": [
      {
       "acf_fc_layout": "text",
-      "text": "<p>Get in touch for a free, no-obligation consultation today.</p>\n<a href=\"/contact/\" class=\"btn btn-primary px-7 py-3.5 text-base\">Contact Us</a>\n<a href=\"tel:0862490115\" class=\"btn btn-outline-light px-7 py-3.5 text-base\">Call 08 6249 0115</a>"
+      "text": "<p>Get in touch for a free, no-obligation consultation today.</p>"
+     },
+     {
+      "acf_fc_layout": "buttons",
+      "items": [
+       {
+        "link": {
+         "title": "Contact Us",
+         "url": "/contact/",
+         "target": ""
+        },
+        "style": "",
+        "booking": 0
+       },
+       {
+        "link": {
+         "title": "Call 08 6249 0115",
+         "url": "tel:0862490115",
+         "target": ""
+        },
+        "style": "",
+        "booking": 0
+       }
+      ]
      }
     ],
     "blocks_right": [
@@ -1149,7 +1494,30 @@
     "blocks": [
      {
       "acf_fc_layout": "text",
-      "text": "<p>Get in touch for a free, no-obligation consultation today.</p>\n<a href=\"/contact/\" class=\"btn btn-primary px-7 py-3.5 text-base\">Contact Us</a>\n<a href=\"tel:0862490115\" class=\"btn btn-outline-light px-7 py-3.5 text-base\">Call 08 6249 0115</a>"
+      "text": "<p>Get in touch for a free, no-obligation consultation today.</p>"
+     },
+     {
+      "acf_fc_layout": "buttons",
+      "items": [
+       {
+        "link": {
+         "title": "Contact Us",
+         "url": "/contact/",
+         "target": ""
+        },
+        "style": "",
+        "booking": 0
+       },
+       {
+        "link": {
+         "title": "Call 08 6249 0115",
+         "url": "tel:0862490115",
+         "target": ""
+        },
+        "style": "",
+        "booking": 0
+       }
+      ]
      }
     ],
     "blocks_right": [
@@ -1347,7 +1715,30 @@
     "blocks": [
      {
       "acf_fc_layout": "text",
-      "text": "<h3>Checklists</h3>\n<ul>\n<li><a href=\"/guides/simple-ways-to-get-more-done-each-week/\" class=\"text-action font-semibold hover:text-action-dark transition-colors\">Simple Ways to Get More Done Each Week</a></li>\n<li><a href=\"/guides/building-a-rainy-day-fund-for-your-business/\" class=\"text-action font-semibold hover:text-action-dark transition-colors\">Building a Rainy-Day Fund for Your Business</a></li>\n<li><a href=\"/guides/is-your-business-ready-to-grow/\" class=\"text-action font-semibold hover:text-action-dark transition-colors\">Is Your Business Ready to Grow?</a></li>\n<li><a href=\"/guides/getting-your-new-business-off-the-ground/\" class=\"text-action font-semibold hover:text-action-dark transition-colors\">Getting Your New Business Off the Ground</a></li>\n</ul>\n<a href=\"/guides/\" class=\"text-navy font-bold text-sm\">See All &rarr;</a>\n<h3>Templates</h3>\n<ul>\n<li><a href=\"/guides/small-changes-that-add-up-to-more-profit/\" class=\"text-action font-semibold hover:text-action-dark transition-colors\">Small Changes That Add Up to More Profit</a></li>\n<li><a href=\"/guides/working-out-what-itll-really-cost-to-start-up/\" class=\"text-action font-semibold hover:text-action-dark transition-colors\">Working Out What It&#8217;ll Really Cost to Start Up</a></li>\n<li><a href=\"/guides/how-many-sales-do-you-need-to-break-even/\" class=\"text-action font-semibold hover:text-action-dark transition-colors\">How Many Sales Do You Need to Break Even?</a></li>\n<li><a href=\"/guides/pricing-your-products-so-you-actually-make-money/\" class=\"text-action font-semibold hover:text-action-dark transition-colors\">Pricing Your Products So You Actually Make Money</a></li>\n<li><a href=\"/guides/writing-a-business-plan-without-the-jargon/\" class=\"text-action font-semibold hover:text-action-dark transition-colors\">Writing a Business Plan Without the Jargon</a></li>\n</ul>\n<a href=\"/guides/\" class=\"text-navy font-bold text-sm\">See All &rarr;</a>\n<h3>Courses</h3>\n<ul>\n<li><a href=\"/get-started-with-xero/\" class=\"text-action font-semibold hover:text-action-dark transition-colors\">Get Started with Xero</a></li>\n<li><a href=\"/clarity-check/\">Take the free Clarity Check</a></li>\n</ul>\n<h2>Want these tailored to your business?</h2>\n<p>Get in touch for a free, no-obligation consultation today.</p>\n<a href=\"/contact/\" class=\"btn btn-primary px-7 py-3.5 text-base\">Contact Us</a>\n<a href=\"tel:0862490115\" class=\"btn btn-outline-light px-7 py-3.5 text-base\">Call 08 6249 0115</a>"
+      "text": "<h3>Checklists</h3>\n<ul>\n<li><a href=\"/guides/simple-ways-to-get-more-done-each-week/\" class=\"text-action font-semibold hover:text-action-dark transition-colors\">Simple Ways to Get More Done Each Week</a></li>\n<li><a href=\"/guides/building-a-rainy-day-fund-for-your-business/\" class=\"text-action font-semibold hover:text-action-dark transition-colors\">Building a Rainy-Day Fund for Your Business</a></li>\n<li><a href=\"/guides/is-your-business-ready-to-grow/\" class=\"text-action font-semibold hover:text-action-dark transition-colors\">Is Your Business Ready to Grow?</a></li>\n<li><a href=\"/guides/getting-your-new-business-off-the-ground/\" class=\"text-action font-semibold hover:text-action-dark transition-colors\">Getting Your New Business Off the Ground</a></li>\n</ul>\n<a href=\"/guides/\" class=\"text-navy font-bold text-sm\">See All &rarr;</a>\n<h3>Templates</h3>\n<ul>\n<li><a href=\"/guides/small-changes-that-add-up-to-more-profit/\" class=\"text-action font-semibold hover:text-action-dark transition-colors\">Small Changes That Add Up to More Profit</a></li>\n<li><a href=\"/guides/working-out-what-itll-really-cost-to-start-up/\" class=\"text-action font-semibold hover:text-action-dark transition-colors\">Working Out What It&#8217;ll Really Cost to Start Up</a></li>\n<li><a href=\"/guides/how-many-sales-do-you-need-to-break-even/\" class=\"text-action font-semibold hover:text-action-dark transition-colors\">How Many Sales Do You Need to Break Even?</a></li>\n<li><a href=\"/guides/pricing-your-products-so-you-actually-make-money/\" class=\"text-action font-semibold hover:text-action-dark transition-colors\">Pricing Your Products So You Actually Make Money</a></li>\n<li><a href=\"/guides/writing-a-business-plan-without-the-jargon/\" class=\"text-action font-semibold hover:text-action-dark transition-colors\">Writing a Business Plan Without the Jargon</a></li>\n</ul>\n<a href=\"/guides/\" class=\"text-navy font-bold text-sm\">See All &rarr;</a>\n<h3>Courses</h3>\n<ul>\n<li><a href=\"/get-started-with-xero/\" class=\"text-action font-semibold hover:text-action-dark transition-colors\">Get Started with Xero</a></li>\n<li><a href=\"/clarity-check/\">Take the free Clarity Check</a></li>\n</ul>\n<h2>Want these tailored to your business?</h2>\n<p>Get in touch for a free, no-obligation consultation today.</p>"
+     },
+     {
+      "acf_fc_layout": "buttons",
+      "items": [
+       {
+        "link": {
+         "title": "Contact Us",
+         "url": "/contact/",
+         "target": ""
+        },
+        "style": "",
+        "booking": 0
+       },
+       {
+        "link": {
+         "title": "Call 08 6249 0115",
+         "url": "tel:0862490115",
+         "target": ""
+        },
+        "style": "",
+        "booking": 0
+       }
+      ]
      }
     ]
    }

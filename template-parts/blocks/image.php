@@ -1,1 +1,2 @@
-<?php if ( ! empty( $args['image'] ) ) : ?><figure class="pic"><?php echo botg_img( $args['image'], '', $args['alt'] ?? null ); // phpcs:ignore ?><?php if ( ! empty( $args['caption'] ) ) : ?><figcaption><?php echo esc_html( $args['caption'] ); ?></figcaption><?php endif; ?></figure><?php endif; ?>
+<?php /* "cover" gives the photo its shape and its scroll motion (assets/js/anim.js) */ ?>
+<?php if ( ! empty( $args['image'] ) ) : ?><figure class="pic"><?php echo botg_img( $args['image'], botg_is_tall( $args['image'] ) ? 'cover tall' : 'cover flat', $args['alt'] ?? null ); // phpcs:ignore ?><?php if ( ! empty( $args['caption'] ) ) : ?><figcaption><?php echo esc_html( $args['caption'] ); ?></figcaption><?php endif; ?></figure><?php endif; ?>
