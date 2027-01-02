@@ -3,6 +3,56 @@
     "title": "Partner page",
     "fields": [
         {
+            "key": "field_botg_partner_job",
+            "label": "Group on the Partners page",
+            "name": "job",
+            "aria-label": "",
+            "type": "select",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "40",
+                "class": "",
+                "id": ""
+            },
+            "choices": {
+                "accounting": "Accounting",
+                "receipts": "Receipts and bills",
+                "staff": "Staff and rosters",
+                "stock": "Stock and jobs"
+            },
+            "default_value": "accounting",
+            "return_format": "value",
+            "multiple": 0,
+            "allow_null": 0,
+            "ui": 0,
+            "ajax": 0,
+            "placeholder": "",
+            "create_options": 0,
+            "save_options": 0
+        },
+        {
+            "key": "field_botg_partner_line",
+            "label": "Short line on the Partners page",
+            "name": "line",
+            "aria-label": "",
+            "type": "text",
+            "instructions": "A few words, for example: Rosters and timesheets",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "60",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "",
+            "maxlength": "",
+            "placeholder": "",
+            "prepend": "",
+            "append": ""
+        },
+        {
             "key": "field_botg_partner_goes_in",
             "label": "Goes in",
             "name": "goes_in",
@@ -84,5 +134,5 @@
     "display_title": "",
     "allow_ai_access": false,
     "ai_description": "",
-    "modified": 1798454738
+    "modified": 1798498224
 }

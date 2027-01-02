@@ -75,13 +75,15 @@ function botg_fill( $key, $name, $value, $post_id ) {
 	return 1;
 }
 
-/** Lists this theme's field groups in the Weavit Fields menu, ready to edit. Groups already there are left alone. */
+/** Lists this theme's field groups in the Weavit Fields menu, ready to edit, and updates the ones that are older than the theme's file. */
 function botg_sync_field_groups() {
 	$done = 0;
 	foreach ( acf_get_field_groups() as $group ) {
-		if ( empty( $group['ID'] ) && 'json' === ( $group['local'] ?? '' ) && 0 === strpos( $group['key'], 'group_botg_' ) ) {
-			$data = json_decode( (string) file_get_contents( BOTG_DIR . '/acf-json/' . $group['key'] . '.json' ), true );
-			if ( $data ) {
+		if ( 0 === strpos( $group['key'], 'group_botg_' ) ) {
+			$data  = json_decode( (string) @file_get_contents( BOTG_DIR . '/acf-json/' . $group['key'] . '.json' ), true );
+			$saved = acf_get_field_group_post( $group['key'] );
+			if ( $data && ( ! $saved || $data['modified'] > get_post_modified_time( 'U', true, $saved ) ) ) {
+				$data['ID'] = $saved ? $saved->ID : 0;
 				acf_import_field_group( $data );
 				$done++;
 			}
@@ -139,6 +141,18 @@ function botg_setup_details() {
 			}
 		}
 	}
+	foreach ( botg_content( 'services' ) as $slug => $parts ) {
+		$post = get_page_by_path( $slug, OBJECT, 'service' );
+		foreach ( $post ? $parts : array() as $name => $value ) {
+			$done += botg_fill( 'field_botg_service_' . $name, $name, $value, $post->ID );
+		}
+	}
+	foreach ( $extras['partner_list'] as $slug => $parts ) {
+		$post = get_page_by_path( $slug, OBJECT, 'integration' );
+		foreach ( $post ? $parts : array() as $name => $value ) {
+			$done += botg_fill( 'field_botg_partner_' . $name, $name, $value, $post->ID );
+		}
+	}
 	foreach ( $extras['partner_flow'] as $slug => $flow ) {
 		$post = get_page_by_path( $slug, OBJECT, 'integration' );
 		if ( $post ) {
@@ -156,6 +170,7 @@ function botg_setup_options() {
 	foreach ( $options as $name => $value ) {
 		botg_fill( 'field_botg_options_' . $name, $name, $value, 'option' );
 	}
+	botg_fill( 'field_botg_options_partner_story', 'partner_story', botg_content( 'extras' )['partner_story'], 'option' );
 	$certs = array( 'xero-gold-partner', 'xero-certified-advisor', 'myob-diamond-partner', 'myob-certified-consultant', 'quickbooks-proadvisor', 'dext-partner', 'hubdoc-partner', 'cin7-partner', 'tpb-bas-agent', 'icb-member' );
 	botg_fill( 'field_botg_options_certs', 'certs', array_map( function ( $file ) {
 		return array( 'image' => 'partners/' . $file . ( 'icb-member' === $file ? '.jpg' : '.png' ), 'name' => ucwords( str_replace( '-', ' ', $file ) ) );

@@ -99,5 +99,65 @@
     "Onsite in Perth or remote across Australia"
    ]
   }
+ },
+ "partner_story": [
+  {
+   "title": "Your accounting file",
+   "text": "Xero, MYOB or QuickBooks Online. This is where every number ends up."
+  },
+  {
+   "title": "Receipts and bills",
+   "text": "Snap a photo or forward an email. Dext and Hubdoc send it straight to your file."
+  },
+  {
+   "title": "Staff hours",
+   "text": "Approved Deputy timesheets flow through to payroll."
+  },
+  {
+   "title": "Stock and jobs",
+   "text": "Cin7 sends your stock and sales. MechanicDesk sends your workshop jobs."
+  },
+  {
+   "title": "Your BAS, ready to go",
+   "text": "Everything is in one place, so we can check it and lodge it for you."
+  }
+ ],
+ "partner_list": {
+  "xero": {
+   "job": "accounting",
+   "line": "The one we recommend most"
+  },
+  "myob": {
+   "job": "accounting",
+   "line": "MYOB Business and AccountRight"
+  },
+  "quickbooks-online": {
+   "job": "accounting",
+   "line": "Good value for growing businesses"
+  },
+  "cloud-accounting": {
+   "job": "accounting",
+   "line": "New to the cloud? Start here"
+  },
+  "dext": {
+   "job": "receipts",
+   "line": "Snap receipts on your phone"
+  },
+  "hubdoc": {
+   "job": "receipts",
+   "line": "Collects bills and statements"
+  },
+  "deputy": {
+   "job": "staff",
+   "line": "Rosters and timesheets"
+  },
+  "cin7": {
+   "job": "stock",
+   "line": "Stock, orders and sales channels"
+  },
+  "mechanicdesk": {
+   "job": "stock",
+   "line": "For auto workshops"
+  }
  }
 }

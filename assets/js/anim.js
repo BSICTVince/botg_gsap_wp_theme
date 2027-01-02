@@ -51,7 +51,7 @@
       onComplete: () => gsap.set(batch, { clearProps: 'transform,opacity,visibility,transition' })
     }) });
   };
-  rise('.s-card, .s-quote, .facts > div', { y: 60, autoAlpha: 0 });
+  rise('.s-card, .s-quote, .facts > div, .sd-steps li, .sd-q > div', { y: 60, autoAlpha: 0 });
   rise('.s-person', { x: -40, autoAlpha: 0 });
   rise('.split > .reveal, .prose.reveal, .aside aside .box', { y: 40, autoAlpha: 0 });
   rise('.logos img, .chips li', { scale: .6, autoAlpha: 0 });

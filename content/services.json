@@ -1,0 +1,139 @@
+{
+  "bas-ias-lodgments": {
+    "intro": "We prepare and lodge your activity statements as your registered BAS agent, so you can get back to work.",
+    "facts": [
+      { "label": "How often", "text": "Monthly or quarterly" },
+      { "label": "Who lodges", "text": "We do, online" },
+      { "label": "Registered with", "text": "Tax Practitioners Board" },
+      { "label": "Where", "text": "Perth or remote" }
+    ],
+    "care": [
+      { "title": "Preparing it", "text": "Your BAS or IAS, ready to lodge." },
+      { "title": "Checking it", "text": "GST, PAYG withholding and instalments." },
+      { "title": "Lodging it", "text": "Sent to the ATO electronically." },
+      { "title": "Dealing with the ATO", "text": "We talk to them, so you don't have to." }
+    ],
+    "kinds_title": "BAS or IAS: which one is yours?",
+    "kinds": [
+      { "tag": "BAS", "title": "Business Activity Statement", "text": "For businesses registered for GST.", "points": "GST\nPAYG withholding from wages\nPAYG instalments" },
+      { "tag": "IAS", "title": "Instalment Activity Statement", "text": "Usually for those not registered for GST who have PAYG to report.", "points": "PAYG withholding from wages\nPAYG instalments" }
+    ],
+    "kinds_note": "Not sure? Ask us and we will check for you.",
+    "steps": [
+      { "title": "You share your records", "text": "Through Xero, MYOB or QuickBooks, or send us what you have." },
+      { "title": "We prepare and check", "text": "We reconcile the figures and ask if something looks off." },
+      { "title": "You approve", "text": "You see the amount before anything is sent." },
+      { "title": "We lodge", "text": "It goes to the ATO, and you know what to pay and when." }
+    ],
+    "dates_title": "Quarterly BAS due dates",
+    "dates_text": "Standard ATO dates. As your agent, we can often get you more time.",
+    "dates": [
+      { "label": "July to September", "date": "28 Oct" },
+      { "label": "October to December", "date": "28 Feb" },
+      { "label": "January to March", "date": "28 Apr" },
+      { "label": "April to June", "date": "28 Jul" }
+    ],
+    "faqs": [
+      { "question": "I'm behind on my BAS. Can you help?", "answer": "Yes. Rescue bookkeeping is our specialty. We bring your records up to date, then lodge what is missing." },
+      { "question": "I had no sales. Do I still lodge?", "answer": "Yes. If the ATO sends you an activity statement, you still need to lodge it, even when there is nothing to report." },
+      { "question": "What if the due date is on a weekend?", "answer": "You can lodge and pay on the next business day." },
+      { "question": "Do I need to visit your office?", "answer": "No. We work with you in person around Perth, or completely online." }
+    ],
+    "review_name": "Hew"
+  },
+  "bookkeeping-reconciliations": {
+    "intro": "We code your transactions, reconcile every account and show you where you stand, in plain English.",
+    "facts": [
+      { "label": "How often", "text": "Every week or month" },
+      { "label": "Software", "text": "Xero, MYOB or QuickBooks" },
+      { "label": "Behind?", "text": "We do rescue bookkeeping" },
+      { "label": "Where", "text": "Perth or remote" }
+    ],
+    "care": [
+      { "title": "Sorting transactions", "text": "Every sale and expense coded to the right place." },
+      { "title": "Reconciling accounts", "text": "Your books match your bank." },
+      { "title": "Bills and invoices", "text": "What you owe, and who owes you." },
+      { "title": "Clear reports", "text": "Monthly profit and loss, and cash flow." }
+    ],
+    "kinds_title": "Up to date or behind?",
+    "kinds": [
+      { "tag": "Up to date", "title": "Regular bookkeeping", "text": "For books that need steady care.", "points": "Transactions coded\nAccounts reconciled\nReports you can read" },
+      { "tag": "Behind", "title": "Rescue bookkeeping", "text": "For missed months or messy records.", "points": "Overdue books caught up\nEvery account reconciled\nA clean start from here" }
+    ],
+    "kinds_note": "Not sure? Ask us and we will take a look.",
+    "steps": [
+      { "title": "You share your records", "text": "Through Xero, MYOB or QuickBooks, or send us what you have." },
+      { "title": "We sort and reconcile", "text": "Every transaction coded, every account checked." },
+      { "title": "We ask if unsure", "text": "If something is unclear, we check with you." },
+      { "title": "You get clear reports", "text": "Plain English numbers you can act on." }
+    ],
+    "faqs": [
+      { "question": "My books are months behind. Can you help?", "answer": "Yes. Catch-up and rescue bookkeeping is our specialty." },
+      { "question": "Which software do you work with?", "answer": "Xero, MYOB and QuickBooks Online, plus tools such as Dext and Hubdoc for receipts." },
+      { "question": "Can you do my BAS as well?", "answer": "Yes. We are registered BAS agents, so we can prepare and lodge it for you." },
+      { "question": "Do I need to visit your office?", "answer": "No. We work with you in person around Perth, or completely online." }
+    ],
+    "review_name": "Greg"
+  },
+  "payroll-cloud-setup": {
+    "intro": "We choose the right software with you, move your data across, train your team and stay on call.",
+    "facts": [
+      { "label": "When", "text": "Set up, then each pay run" },
+      { "label": "Software", "text": "Xero, MYOB or QuickBooks" },
+      { "label": "Payroll", "text": "Single Touch Payroll" },
+      { "label": "Where", "text": "Perth or remote" }
+    ],
+    "care": [
+      { "title": "The right platform", "text": "We look at how you work, then recommend what fits." },
+      { "title": "A clean move", "text": "Your data and chart of accounts, moved across properly." },
+      { "title": "Less paperwork", "text": "Receipts sent in by phone with Dext or Hubdoc." },
+      { "title": "Team training", "text": "We show your team how it works, and stay on call." }
+    ],
+    "kinds_title": "What do you need?",
+    "kinds": [
+      { "tag": "Cloud setup", "title": "Moving to the cloud", "text": "For new files, or a move from older software.", "points": "Software selection\nData migration\nTraining for your team" },
+      { "tag": "Payroll", "title": "Paying your team", "text": "For businesses with staff.", "points": "Payroll set up for your business\nPublic holidays accounted for\nSingle Touch Payroll reporting" }
+    ],
+    "kinds_note": "Need both? We can set them up together.",
+    "steps": [
+      { "title": "We look at how you work", "text": "Your team, your paperwork and what slows you down." },
+      { "title": "We recommend and set up", "text": "The right platform, set up for your business." },
+      { "title": "We move your data", "text": "Cleanly, so you start with good numbers." },
+      { "title": "We train your team", "text": "Then stay on call as you grow." }
+    ],
+    "faqs": [
+      { "question": "Which software should I use?", "answer": "It depends on how you work. We look at that first, then recommend Xero, MYOB or QuickBooks." },
+      { "question": "Can you move my old data across?", "answer": "Yes. We move your data and set up your chart of accounts." },
+      { "question": "Do you help after the setup?", "answer": "Yes. We train your team and stay on call." },
+      { "question": "Do I need to visit your office?", "answer": "No. We work with you in person around Perth, or completely online." }
+    ],
+    "review_name": "Leonie"
+  },
+  "public-trustees-reporting": {
+    "intro": "We prepare your annual statements of accounts for the Public Trustee and take the stress out of it.",
+    "facts": [
+      { "label": "How often", "text": "Every year" },
+      { "label": "Who it is for", "text": "Administrators" },
+      { "label": "What we prepare", "text": "Annual statement of accounts" },
+      { "label": "Where", "text": "Onsite in Perth or remote" }
+    ],
+    "care": [
+      { "title": "Annual statements", "text": "Prepared for the Public Trustee." },
+      { "title": "Good records", "text": "Record keeping that stands up to review." },
+      { "title": "Deadlines", "text": "We track them, to help you avoid late fines." },
+      { "title": "Support for you", "text": "Help from people who know this kind of bookkeeping." }
+    ],
+    "steps": [
+      { "title": "We talk it through", "text": "Tell us about your role and what is due." },
+      { "title": "You share the records", "text": "Send us what you have, or we can come to you in Perth." },
+      { "title": "We prepare the statement", "text": "We organise the records and complete the accounts." },
+      { "title": "You are ready to report", "text": "With a clear statement and tidy records." }
+    ],
+    "faqs": [
+      { "question": "Are annual statements compulsory?", "answer": "Yes. If you are required to report to the Public Trustee, annual statements of accounts are compulsory." },
+      { "question": "What if my statement is late?", "answer": "Missed or late statements can attract hefty fines, so talk to us early." },
+      { "question": "Can you help outside Perth?", "answer": "Yes. We work onsite in Perth, or remotely anywhere in Australia." }
+    ],
+    "review_name": ""
+  }
+}

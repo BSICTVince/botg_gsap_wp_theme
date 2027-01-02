@@ -160,16 +160,35 @@ function botg_card( $post_id, $media = null, $meta = '' ) {
 	);
 }
 
-function botg_partner_logo( $post_id ) {
+/** A partner's logo, or '' when it has none. */
+function botg_partner_image( $post_id, $alt = '' ) {
 	$logos = array( 'xero' => 'xero-gold-partner.png', 'myob' => 'myob-diamond-partner.png', 'cin7' => 'cin7-partner.png', 'dext' => 'dext-partner.png', 'hubdoc' => 'hubdoc-partner.png', 'quickbooks-online' => 'quickbooks-proadvisor.png' );
 	$slug  = get_post_field( 'post_name', $post_id );
-	$title = get_the_title( $post_id );
 	if ( isset( $logos[ $slug ] ) ) {
-		$logo = botg_img( 'partners/' . $logos[ $slug ], '', $title . ' logo' );
-	} else {
-		$logo = has_post_thumbnail( $post_id ) ? get_the_post_thumbnail( $post_id, 'medium' ) : '<b>' . esc_html( $title ) . '</b>';
+		return botg_img( 'partners/' . $logos[ $slug ], '', $alt ? $alt : get_the_title( $post_id ) . ' logo' );
 	}
-	return '<div class="logo">' . $logo . '</div>';
+	return has_post_thumbnail( $post_id ) ? get_the_post_thumbnail( $post_id, 'medium' ) : '';
+}
+
+function botg_partner_logo( $post_id ) {
+	$logo = botg_partner_image( $post_id );
+	return '<div class="logo">' . ( $logo ? $logo : '<b>' . esc_html( get_the_title( $post_id ) ) . '</b>' ) . '</div>';
+}
+
+/** A field that was never saved uses the starting content. Saved but empty stays empty, so a section can be removed. */
+function botg_saved_or( $name, $post_id, $start ) {
+	$value = metadata_exists( 'post', $post_id, $name ) ? botg_field( $name, $post_id ) : null;
+	return null === $value ? $start : $value;
+}
+
+/** Part of a service page. Starting content: content/services.json. */
+function botg_service_part( $name, $post_id ) {
+	return botg_saved_or( $name, $post_id, botg_content( 'services' )[ get_post_field( 'post_name', $post_id ) ][ $name ] ?? '' );
+}
+
+/** A partner's group ('job') or short line ('line') on the Partners page. */
+function botg_partner_part( $name, $post_id ) {
+	return botg_saved_or( $name, $post_id, botg_content( 'extras' )['partner_list'][ get_post_field( 'post_name', $post_id ) ][ $name ] ?? '' );
 }
 
 /** Trail of array( label, url ); the last one has no url. */
@@ -222,12 +241,4 @@ function botg_consult_box() {
 function botg_author( $post_id ) {
 	$name = get_post_meta( $post_id, 'byline', true );
 	return $name ? $name : get_the_author_meta( 'display_name', (int) get_post_field( 'post_author', $post_id ) );
-}
-
-/** Google reviews (Weavit > Google Reviews) in the theme's colours. '' when not connected or Google sent none to show. */
-function botg_google_reviews( $limit = 5 ) {
-	if ( ! function_exists( 'weavit_google_reviews_list' ) || ! weavit_google_reviews_list( $limit ) ) {
-		return '';
-	}
-	return '<div class="google-reviews reveal">' . do_shortcode( '[weavit_google_reviews layout="grid" style="classic" cols="3" accent="#A80C7A" limit="' . (int) $limit . '"]' ) . '</div>';
 }
